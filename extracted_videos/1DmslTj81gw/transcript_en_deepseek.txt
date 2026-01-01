@@ -1,0 +1,460 @@
+[00:00:04] Hello friends, I Neel Jahangir welcome
+[00:00:06] you to The 15 Minute Show in which today
+[00:00:08] in this session we are going to talk
+[00:00:10] about input and output devices. You
+[00:00:12] all know from input and output devices
+[00:00:14] many questions in your exam are asked.
+[00:00:16] are asked. But after today, a single question you will get wrong. That is not going
+[00:00:20] to happen. Let's start. Look, first of all
+[00:00:21] it is essential for us to understand that what are input and
+[00:00:23] output devices? Now, in very
+[00:00:26] easy language, I explain things.
+[00:00:27] For example, suppose you are running a laptop,
+[00:00:30] phone, tablet or you are watching this video
+[00:00:32] no? Watching from laptop or
+[00:00:34] watching from phone or you are watching in TV,
+[00:00:36] watching anywhere. What did you do?
+[00:00:38] sir? We first thought that The 15
+[00:00:40] Minute Show sir's daily comes at 8:00. So
+[00:00:42] you must have searched Neeraj sir. Now, how
+[00:00:44] did you search? You took sir's keyboard
+[00:00:46] we and N double E R A J. This means what
+[00:00:49] are you doing? Sir, we have some data in our
+[00:00:51] mind came. In our mind, it came that sir's
+[00:00:52] video should be watched and you searched
+[00:00:54] N double E R A J. Searched that sir
+[00:00:56] keyboard we took. Searched on it with keyboard
+[00:00:58] and from keyboard pressed Enter. This
+[00:01:00] means what are you saying? Sir, in your mind
+[00:01:02] some thing data came, right? You are putting that into the computer
+[00:01:04] inside. You are putting it inside the mobile.
+[00:01:06] You are putting it inside the tablet.
+[00:01:07] This means all such systems, all such
+[00:01:10] devices, which puts data into what?
+[00:01:12] Puts into the computer inside, that is called
+[00:01:14] input device. This is the simple definition.
+[00:01:16] What is an output device?
+[00:01:18] That you want something. When the computer gives you
+[00:01:21] that take brother, hold, right? That what
+[00:01:23] is? All are output devices. How? For example,
+[00:01:25] suppose you have taken a printout, right?
+[00:01:27] You thought that sir, these are notes. I am taking a printout
+[00:01:28] of these notes. The printout
+[00:01:30] came in front of you. How did it come sir? It came from a printer.
+[00:01:32] So what is a printer sir? Printer is an
+[00:01:33] output device. You are watching my
+[00:01:35] video. From what are you watching sir? Watching from screen sir, phone's or from computer's
+[00:01:38] monitor. So monitor, what is that sir?
+[00:01:40] It is an output device. You clicked with a mouse.
+[00:01:42] Means it came to your mind
+[00:01:44] that I should double-click on this place.
+[00:01:46] Then sir's class will open.
+[00:01:47] Then what did you do sir? Sir, what did I
+[00:01:50] do? Double-click on that.
+[00:01:51] Means something came to your mind and you want to give it to that computer.
+[00:01:53] Right? So the thing you are
+[00:01:55] giving is input and what you are taking back
+[00:01:58] from it, all those are output devices. For example,
+[00:01:59] you are listening to sound from what? From speaker. So
+[00:02:02] what is a speaker sir? It is an output device.
+[00:02:03] Means speaker is giving you something. Just as
+[00:02:05] you are giving, this means input and that is giving you
+[00:02:07] output. There is a simple definition.
+[00:02:09] Upon understanding this, all doubts will get clear.
+[00:02:11] will get clear. From today onwards, things will never be mistaken.
+[00:02:14] Now let us begin. First of all, let's talk
+[00:02:15] about sir keyboard. What is a keyboard sir? You
+[00:02:18] will say sir, what type of device is keyboard?
+[00:02:20] It is an input device. Talking about definition
+[00:02:22] then the devices which are used to
+[00:02:24] provide instructions and data to the computer
+[00:02:26] are used. What are called? Input device
+[00:02:28] is. It is called. Here, talking about keyboard
+[00:02:30] then remember, keyboard
+[00:02:31] is an input device. What type of device is it sir?
+[00:02:33] First, remember. It is an input device.
+[00:02:35] There is no need to remember it like this. You know it sir. Right?
+[00:02:36]
+[00:02:40] You know directly that sir input device
+[00:02:45] are called those devices which do what?
+[00:02:47] Put things inside the computer. Okay?
+[00:02:49] You remember like this, why are we
+[00:02:50] getting into difficulty? Yes sir, understood
+[00:02:52] what is an input device? Now look
+[00:02:56] here, many times in exam it is asked
+[00:02:57] that brother, tell me, generally keyboard
+[00:02:59] has how many buttons? So remember sir
+[00:03:01] generally it has 104 buttons. How many
+[00:03:04] buttons? There are 104 buttons.
+[00:03:06] This is to be remembered. What work does it come for sir? It comes for
+[00:03:07] typing. It is like a typewriter
+[00:03:09] and it has buttons and
+[00:03:12] how many buttons? 104 buttons, those are.
+[00:03:14] With which part of the computer is it connected?
+[00:03:16] So remember sir, it is connected to the CPU.
+[00:03:17] Connected to the CPU.
+[00:03:19] How is it connected? Either
+[00:03:21] currently by USB or Bluetooth
+[00:03:23] it is connected. It is and earlier by what
+[00:03:26] was it connected? Earlier it was connected by PS/2.
+[00:03:27] PS/2, such a round one, that comes.
+[00:03:29] Right? Such a round one, right, pin comes
+[00:03:31] in which such protruding ones are there. It is
+[00:03:33] called PS.
+[00:03:35] Okay? Now by what does it come sir? Now USB
+[00:03:37] the square pin that comes, USB one, which
+[00:03:39] you also use for charging, such a pin comes, USB
+[00:03:40] one. From that, connect it to your CPUs or
+[00:03:45] or by Bluetooth you can come sir. So Bluetooth
+[00:03:46] keyboards have started coming, so directly by Bluetooth
+[00:03:47] they connect. When was it invented?
+[00:03:49] So remember sir, its invention is
+[00:03:51] when did it happen? Exactly many
+[00:03:53] inventions. You have to remember sir, its
+[00:03:55] invention, it happened in 1868. In 1868
+[00:03:58] what happened? Bluetooth's this, keyboard's
+[00:04:00] invention happened. And Christopher
+[00:04:03] Christopher whose name was Christopher Latham.
+[00:04:06] What did he do? Its invention
+[00:04:07] was done by him. Christopher Latham Sholes.
+[00:04:09] Christopher, let's see, Christo
+[00:04:23] Okay? By him, what was done?
+[00:04:25] Invention was done. Remember.
+[00:04:27] By Christopher, right, Latham, invention
+[00:04:29] was done. General keyboard has 104
+[00:04:31] buttons. This also remember. And
+[00:04:33] right? A keyboard, how many
+[00:04:35] alphabets does it have? So sir, only 26 are there.
+[00:04:37] Is there any point in telling that we are such fools
+[00:04:38] what? No sir, we are not that foolish.
+[00:04:40] But yes, 26 what are there? Keyboard
+[00:04:42] in it, what are there? Buttons are there. Then
+[00:04:43] look, I show you a keyboard. This
+[00:04:45] look, this keyboard is visible to you, right? Now
+[00:04:48] here, if you look at the keyboard then here
+[00:04:50] look, comfortably look at it. In this keyboard
+[00:04:52] where does it start from? So you will say sir
+[00:04:53] Q W E R T, right? So
+[00:04:55] remember, this type of keyboard, which one is
+[00:04:57] it? Q W E R T type, what
+[00:04:59] is it? It is a keyboard. So many times in exam
+[00:05:00] it is asked that the keyboard we
+[00:05:02] use, which one is it? So which one is it?
+[00:05:04] Q W E R T Y, that is the keyboard.
+[00:05:06] This we have to remember. In it,
+[00:05:08] alphanumeric keys are there. Alphanumeric means
+[00:05:10] alphabet ones, numerical means 1 2 3, from 0
+[00:05:12] start. Up to nine, these buttons are there.
+[00:05:14] Those are called alphanumeric keys.
+[00:05:16] In it, function buttons are there,
+[00:05:18] in which F1, F2, F3, F4, F5, these F12 up to buttons
+[00:05:21] are there. How many functions are there? In wedding
+[00:05:22] 12 functions are there, in wedding. So
+[00:05:24] same functions are given only in this.
+[00:05:26] Each function has a different use.
+[00:05:29] This we have to understand. Okay? From F1 to function keys at the very top.
+[00:05:31] Here function keys are there. From F1
+[00:05:34] starting to F12 up to, what are there sir? In it
+[00:05:37] buttons are there. And all these buttons
+[00:05:39] do different work. This we have to
+[00:05:41] understand in the evening. First of all, F1 is there which
+[00:05:44] is used for help. F1 is used in what?
+[00:05:46] Generally, look, help. F1
+[00:05:54] is used for help. F2 is used for what?
+[00:05:57] Rename. Look, I will not be able to tell you in much
+[00:05:58] detail because you
+[00:06:00] all understand that keyboard
+[00:06:02] is very difficult to understand, I mean a very long
+[00:06:04] chapter. In the whole keyboard, I can take a 1-hour
+[00:06:06] class. So here what
+[00:06:07] is it? Keyboard is a bit, right, long. So I
+[00:06:10] am telling you by speaking. In F1, what
+[00:06:11] happens sir? In F1, sir, it is used for help.
+[00:06:13] F2 is used for what? F2 sir is for rename.
+[00:06:15] F3 is used in what? In F3
+[00:06:17] we search. In F4, what comes sir?
+[00:06:19] Right? The last thing you did, in that
+[00:06:22] change can happen. Or with Alt
+[00:06:23] if you press F4, then the system will attempt to close.
+[00:06:25] will attempt to do. Right? F5 does what?
+[00:06:27] So look, now F5, remember, all these
+[00:06:30] things, every, like if you use Microsoft PowerPoint
+[00:06:32] on Microsoft PowerPoint, then
+[00:06:34] F5 will do different work. Right? It is possible you
+[00:06:36] are working in some other software, then
+[00:06:37] in that function keys do different work. Some basic
+[00:06:39] are like F1 will always be used for help.
+[00:06:40] F2 is for rename.
+[00:06:42] F3 will be used for search.
+[00:06:42] F4, with Alt and with
+[00:06:45] F, so if you press F4, the system that is running
+[00:06:47] will close. Okay? Press two-three times,
+[00:06:49] then like all will close.
+[00:06:51] After that also, if you press, then what will happen?
+[00:06:53] For shutting down, the shutdown button for you
+[00:06:54] will turn on. Its dialog box
+[00:06:57] will open. Like this, total how many are there,
+[00:06:59] remember, and understand, yes, now one question came for F7
+[00:07:01] in Patwar, remember
+[00:07:02] F7 does what? That for spelling-related
+[00:07:05] errors, it is used for checking them.
+[00:07:07] F7, what does it do?
+[00:07:08] Spelling-related errors, for checking them, work
+[00:07:11] is used. This must be remembered.
+[00:07:13] Look ahead. Yes sir.
+[00:07:16] Let's talk ahead. Ahead in it, right, and which
+[00:07:18] keys are there, like one we saw alphanumeric keys, meaning alphabet
+[00:07:20] numeric keys are there. Then we
+[00:07:22] said function keys are there. Then in it,
+[00:07:23] navigation keys are there. Navigation means,
+[00:07:25] right sir, such arrow marks are made. Such
+[00:07:27] such and such, these what are there sir? Navigation
+[00:07:29] keys are there. These what are there? Navigation
+[00:07:32] keys. In navigation keys, many keys are there. In navigation,
+[00:07:34] one is your these that I am telling, these are
+[00:07:36] arrow keys in navigation. Arrow arrow are made.
+[00:07:38] So these are part of navigation keys.
+[00:07:41] They ask, navigation keys, right, which
+[00:07:43] you or in English say navigation
+[00:07:45] keys. Right? Which keys are included in it?
+[00:07:47] So arrow is, one is your Home key, End key,
+[00:07:49] Page Up key, right? And Page Down key.
+[00:07:52] All these what are there sir? Navigation
+[00:07:55] keys are there. Page Up, for going up,
+[00:07:56] navigation is being used, for going down.
+[00:07:58] All these, right, are there. Then Enter is there,
+[00:08:01] Backspace is there, Delete, Tab, all these
+[00:08:03] what are? Are part of navigation keys.
+[00:08:05] Then some, right, combination keys
+[00:08:09] are there. Combination means, your
+[00:08:10] communication
+[00:08:12] keys. These are used for what work sir? Like
+[00:08:14] Control is, Alt is. When pressed with someone,
+[00:08:16] they are used. You should also know about these keys.
+[00:08:18] Then look, let's talk next. Next is your mouse.
+[00:08:20] Mouse also what is doing sir? In mouse also
+[00:08:22] we click. Meaning like you must have clicked
+[00:08:23] must have operated mouse. With mouse
+[00:08:25] what do you do? Sir, something is running in our mind.
+[00:08:27] That we use to put into the computer.
+[00:08:29] This means this also does what sir? This also is what?
+[00:08:30] It is an input device. Remember.
+[00:08:32] This is what type of device sir? It is an input device.
+[00:08:34] Remember. This is what type
+[00:08:36] of device? It is an input device. Remember.
+[00:08:37] There is a mouse pad. Mouse pad, what
+[00:08:39] is it sir? It is such on which we
+[00:08:41] move the mouse. Like this, placing hand. This is mouse
+[00:08:43] pad. In exam, a question has been asked.
+[00:08:44] What is a mouse pad sir?
+[00:08:46] On which, keeping, mouse is moved. This is mouse
+[00:08:47] pad. Right? And here, in it, a
+[00:08:50] laser is fitted. Right? In it,
+[00:08:53] a right right button is there. A left button
+[00:08:55] is there. In the middle, scroll button is there.
+[00:08:57] That is, with which you can do page up and down.
+[00:08:59] Who invented it?
+[00:09:00] Remember sir, in 1963, Douglas did what?
+[00:09:03] Right? Remember. Douglas,
+[00:09:07] Douglas did what? Its invention
+[00:09:09] was done by him. These can be wireless types.
+[00:09:11] Mechanical mouse can be or
+[00:09:14] optical mouse can be. Optical means
+[00:09:15] in which optical ray comes out. Light
+[00:09:17] quickly burning, you must have seen. All these
+[00:09:19] are what of mouse? Types are there.
+[00:09:20] Let's talk ahead sir. Yes sir, ahead
+[00:09:23] look. Let's see, this what is sir? This is trackball.
+[00:09:25] Trackball can be considered just like a mouse.
+[00:09:26] And this also is what sir? Trackball is also a
+[00:09:28] pointing device. All pointing devices
+[00:09:30] are there. It works as an input device.
+[00:09:32] Okay? All these what are? Pointing
+[00:09:34] devices. If asked, what is a trackball?
+[00:09:35] Then trackball is also sir an input device. What type
+[00:09:38] of device is it? It is an input device. Trackball also
+[00:09:41] brother, here a ball is made. As you
+[00:09:42] rotate it, cursor will rotate.
+[00:09:44] Right? On its upper surface, a ball
+[00:09:46] is there which is used to control the cursor.
+[00:09:48] Ahead look.
+[00:09:50] Let's see. Ahead let's talk about joystick.
+[00:09:52] Joystick, what is it sir? Used in playing games.
+[00:09:53] Children play, rotating
+[00:09:55] rotating. Right? Comes for playing games.
+[00:09:57] So this also is what sir? Right? This also we
+[00:09:58] are doing what? Input. Like suppose
+[00:10:00] you are riding a bike and you want to turn the bike this way.
+[00:10:02] In your mind, to turn the bike this way.
+[00:10:04] So you did like this.
+[00:10:06] Do like this inside. Right? Data went and
+[00:10:07] bike, that turned like this. So this what work
+[00:10:09] is being used for sir? This is working to put your mind's things into the computer.
+[00:10:10] So this also is what? Input device
+[00:10:14] is. This is stylus. This what is doing?
+[00:10:15] In my mind, I thought to write. So
+[00:10:17] here, writing is being written. So what is
+[00:10:19] coming in my mind, to show on the computer,
+[00:10:20] I am working. This also is what sir? This also, right, the pen, that is also
+[00:10:22] input device. Ahead let's talk. Light pen
+[00:10:25] same is that. This also what is sir? This also
+[00:10:27] is an input device. Light pen
+[00:10:29] same is that. This also what is it sir? This also
+[00:10:32] is used in the use of input device.
+[00:10:32] This also we have to remember. Will do.
+[00:10:34] Right? Right? Joystick comes in games.
+[00:10:35] Stylus, that in your pointing device
+[00:10:37] form are used, all these only. Okay
+[00:10:39] Light pen. Ahead look.
+[00:10:42] Let's see, ahead talk. Touch screen.
+[00:10:44] Touch screen, what is it sir?
+[00:10:45] Touch screen you are understanding, right? Touch's
+[00:10:45] meaning is what? Like you click, double click,
+[00:10:46] then you are inputting things, right?
+[00:10:48] In your mind, thought to open YouTube.
+[00:10:50] Thing came in your mind. You pressed button.
+[00:10:52] You did what? Our mind's things. Sir, that
+[00:10:54] we made happen. How made happen? So sir input
+[00:10:56] device is. This means this what is? Input
+[00:10:58] device is. This you must have understood. Ahead look.
+[00:11:01] Let's see, ahead talk. Right? These are your
+[00:11:04] barcode reader. Barcode reader what is doing?
+[00:11:06] Like you have this bar. This like line line
+[00:11:08] line line line line line line is made. You
+[00:11:10] must have seen if gone to shop, such-such
+[00:11:12] light moves. Tick sound comes.
+[00:11:14] Such sound will come and all data will go into the computer.
+[00:11:17] This means we are doing what sir?
+[00:11:18] Right? Taking something and putting into the computer.
+[00:11:20] Putting inside means input device is. Ahead talk.
+[00:11:21] Right? Ahead written is your optical mark
+[00:11:24] reader. Optical mark reader what is it
+[00:11:26] sir? Right? Optical mark reader is. This
+[00:11:28] your OMR sheet etc., to read it, is used. This in what?
+[00:11:30] Optical mark reader is. This in what is used sir?
+[00:11:32] Remember. Optical
+[00:11:34] mark reader is. Barcode reader is.
+[00:11:36] All this in what is used?
+[00:11:37] Right? These for scanning your things are used.
+[00:11:40] Scans and puts into what?
+[00:11:42] Computer. So this also what type of device is
+[00:11:44] sir? This is input device. Ahead talk.
+[00:11:45] Right? Mechanical ink character recognition.
+[00:11:46] This your bank's check, right
+[00:11:49] bank's check, for reading it,
+[00:11:51] device is used. This also is input device.
+[00:11:53] Remember. Ahead look.
+[00:11:55] Ahead written is optical character reader.
+[00:11:57] This character reader, OCR, which is called.
+[00:11:59] Right? OCR also in what is used sir?
+[00:12:01] Remember. This also is a type of input
+[00:12:03] device. In it, letters written on paper
+[00:12:04] are. We recognize them. How does
+[00:12:06] Google Lens work? Same way works. This also
+[00:12:08] is what sir? Is input device only. Remember.
+[00:12:10] Ahead look. Ahead talk about scanner.
+[00:12:11] Scanner what is doing? You are thinking, right?
+[00:12:14] In your mind, image is forming, right? I
+[00:12:17] want to tell, that is coming in understanding
+[00:12:18] that sir, this work does such that you keep some thing inside.
+[00:12:20] Right? So that is going into what?
+[00:12:22] Going into computer inside. You
+[00:12:24] can see it in computer. Like
+[00:12:25] I took this pen. I did like this, then
+[00:12:27] what did I do? This computer is this, so
+[00:12:28] I put this circle inside it. So I
+[00:12:30] am doing what? Inputting. So these
+[00:12:32] all things what are? Input device is.
+[00:12:34] Now look, right? Smart card reader.
+[00:12:35] You must have seen card reader.
+[00:12:37] That stays in hand. Right? Insert card.
+[00:12:39] Card gets scanned and then payment happens.
+[00:12:40] So this also is what sir? Type of input
+[00:12:42] device. Ahead written is QR code reader.
+[00:12:44] QR code reader, you phone is.
+[00:12:45] In phone, when you read QR code, then what are you doing?
+[00:12:48] Doing input work only. QR
+[00:12:49] code on which data is written, that you are putting into phone.
+[00:12:51] So that what is sir? Input
+[00:12:52] device is. Monitor. Now monitor what is sir?
+[00:12:53] This is output device. This what is? Output
+[00:12:55] device is. Pen is input. Pen is putting
+[00:12:57] inside but who is showing? Showing
+[00:13:00] is sir monitor. Monitor is throwing back out.
+[00:13:03] I am trying to put data into it that take brother this
+[00:13:04] output. But this monitor is throwing out.
+[00:13:06] So the thing that shows you in front, which devices are those?
+[00:13:08] Right, those
+[00:13:10] are output devices. Like sir, speaker
+[00:13:11] is. Speaker what is doing sir? Sound is
+[00:13:14] being thrown out, right? Taking sound from computer.
+[00:13:15] Running running, right sir, listening to songs, sir is.
+[00:13:18] Sir, quickly play song. Song you searched.
+[00:13:20] You first put song that brother, I want to listen to this song.
+[00:13:22] This song you input. With whose help sir
+[00:13:24] did? With keyboard's help. Then what happened?
+[00:13:25] Right? That your song is showing on screen.
+[00:13:27] This means that is output device. Then
+[00:13:29] you are hearing sound. So it is going inside you, right, now data?
+[00:13:32] You are understanding, right?
+[00:13:33] Now data where is going sir? Going inside us.
+[00:13:35] So is going inside you. This
+[00:13:37] means that what is? Output device is. You what
+[00:13:39] are sending, that is input, what is coming to you,
+[00:13:41] that is output device. So this what
+[00:13:42] is sir? Speaker remember. This speaker is that what
+[00:13:44] is? Output device is. Ahead look.
+[00:13:46] Right? This what is? Projector. Projector
+[00:13:48] no, but in film hall, shown big
+[00:13:49] screen. Right? That also is what sir? That also
+[00:13:51] is output device. That also is what sir?
+[00:13:54] Output device is. Ahead talk about printer.
+[00:13:55] Printer also what is doing? What is inside the computer
+[00:13:57] matter, that is trying to throw out.
+[00:13:59] Like if I get this screen printed, then same like this what will come out?
+[00:14:01] Will come out. So is coming out, right?
+[00:14:04] Is working for going into your mind.
+[00:14:06] So this also is what sir?
+[00:14:07] Output device is. Remember, this
+[00:14:09] printer is. That is output device. But
+[00:14:11] on it, what is fitted? On it,
+[00:14:12] right, exactly on it, scanner is fitted.
+[00:14:14] And that scanner is that what is?
+[00:14:16] Input device is. Because that scans and
+[00:14:18] puts inside computer. So that then
+[00:14:19] is what sir? Input is. But which pages are coming out,
+[00:14:22] printed, coming out, those
+[00:14:26] are what? Output is. Out means outside.
+[00:14:27] Okay? Ahead look. Inkjet printer.
+[00:14:29] Now printer sir, any which one is,
+[00:14:30] a little in printing, error is coming.
+[00:14:32] This you understand. Inkjet
+[00:14:34] printer's meaning is what brother? Inkjet
+[00:14:36] printer is, that also is a type of printer,
+[00:14:38] so that also is output device and what is sir,
+[00:14:39] laser printer, any which one is brother,
+[00:14:41] laser be, inkjet be, all what are? Output
+[00:14:43] device is. Ahead look, right? Thermal printer
+[00:14:44] is, that also all are, right? Plotter printer,
+[00:14:46] all brother, printer any which one is, all what
+[00:14:48] are? Output device is. This is to be understood. Printer
+[00:14:50] when, wherever printer written comes, all
+[00:14:52] are output device. But inside it, whenever comes,
+[00:14:54] remember, type of input device
+[00:14:56] is. So here, I, here, in merely 15
+[00:14:58] minutes, I am trying to explain to you
+[00:15:00] what is input, what is output. Now when
+[00:15:02] we will read printer, then all things separately
+[00:15:04] will read that brother, what is thermal printer?
+[00:15:06] What is plotter printer? Right?
+[00:15:08] Here, dot matrix printer, what is it?
+[00:15:09] Right? Impact printer, what is it? Non-
+[00:15:11] impact printer, what is it? These are printer's
+[00:15:13] types. Here, I have all in simple
+[00:15:15] language, tried to explain to you
+[00:15:17] that input and output devices, what are they?
+[00:15:18] Often in exam, it was asked, among the following,
+[00:15:20] which device is input device and
+[00:15:22] there you get tricked. So I hope now
+[00:15:23] concept has been understood by you and
+[00:15:25]

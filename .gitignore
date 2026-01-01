@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Project Specific
+browser_session/
+extracted_videos/*/frames/
+extracted_videos/*/screenshots/
+*.mp4
+*.mkv
+
+# Ignore logs
+logs/
+*.log
