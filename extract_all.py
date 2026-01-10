@@ -12,14 +12,14 @@ from datetime import datetime
 try:
     from youtube_transcript_api import YouTubeTranscriptApi, TranscriptsDisabled, NoTranscriptFound
 except ImportError:
-    print("⚠️  Installing youtube-transcript-api...")
+    print("[INFO] Installing youtube-transcript-api...")
     os.system("pip install youtube-transcript-api")
     from youtube_transcript_api import YouTubeTranscriptApi
 
 try:
     import yt_dlp
 except ImportError:
-    print("⚠️  Installing yt-dlp...")
+    print("[INFO] Installing yt-dlp...")
     os.system("pip install yt-dlp")
     import yt_dlp
 
@@ -55,7 +55,7 @@ class VideoExtractor:
     
     def extract_transcript(self):
         """Get full transcript with timestamps - supports any language + translation"""
-        print(f"📝 Extracting transcript for {self.video_id}...")
+        print(f"[INFO] Extracting transcript for {self.video_id}...")
         
         try:
             # Get list of available transcripts
@@ -67,8 +67,8 @@ class VideoExtractor:
                 transcript_data = transcript_list_obj.find_transcript(['en'])
                 fetched = transcript_data.fetch()
                 transcript_list = fetched.snippets  # Use .snippets attribute
-                detected_language = 'en'
-                print(f"✅ Found English transcript")
+                decoded_language = 'en'
+                print(f"[OK] Found English transcript")
             except:
                 # Get any available transcript (try common languages)
                 try:
@@ -76,22 +76,23 @@ class VideoExtractor:
                     fetched = transcript_data.fetch()
                     transcript_list = fetched.snippets  # Use .snippets attribute
                     detected_language = transcript_data.language_code
-                    print(f"✅ Found transcript in: {detected_language}")
+                    print(f"[OK] Found transcript in: {detected_language}")
                     
                     # Get English translation
                     try:
                         translated_data = transcript_data.translate('en')
                         translated_fetched = translated_data.fetch()
+                        translated_fetched = translated_data.fetch()
                         translated_list = translated_fetched.snippets  # Use .snippets attribute
-                        print(f"✅ Translated to English")
+                        print(f"[OK] Translated to English")
                         
                         # Save translated version
                         self._save_transcript_data(translated_list, suffix="_english")
                     except Exception as trans_error:
-                        print(f"⚠️  Translation not available: {trans_error}")
+                        print(f"[WARN] Translation not available: {trans_error}")
                 
                 except Exception as lang_error:
-                    print(f"❌ Could not find any transcript: {lang_error}")
+                    print(f"[ERROR] Could not find any transcript: {lang_error}")
                     self.data['transcript'] = "NOT_AVAILABLE"
                     return False
             
@@ -114,15 +115,17 @@ class VideoExtractor:
             self.data['transcript'] = formatted_transcript
             self.data['transcript_language'] = detected_language
             
-            print(f"✅ Transcript saved: {len(transcript_list)} segments ({detected_language})")
+            self.data['transcript_language'] = detected_language
+            
+            print(f"[OK] Transcript saved: {len(transcript_list)} segments ({detected_language})")
             return True
             
         except (TranscriptsDisabled, NoTranscriptFound) as e:
-            print(f"❌ No transcript available: {e}")
+            print(f"[ERROR] No transcript available: {e}")
             self.data['transcript'] = "NOT_AVAILABLE"
             return False
         except Exception as e:
-            print(f"❌ Error extracting transcript: {e}")
+            print(f"[ERROR] Error extracting transcript: {e}")
             self.data['transcript'] = f"ERROR: {str(e)}"
             return False
     
@@ -154,7 +157,7 @@ class VideoExtractor:
     
     def extract_metadata(self):
         """Get video metadata, chapters, description"""
-        print(f"📊 Extracting metadata for {self.video_id}...")
+        print(f"[INFO] Extracting metadata for {self.video_id}...")
         
         ydl_opts = {
             'quiet': True,
@@ -207,19 +210,22 @@ class VideoExtractor:
                         for ch in self.data['chapters']:
                             f.write(f"{ch['timestamp']} - {ch['title']}\n")
                 
-                print(f"✅ Metadata extracted: {metadata['title']}")
+                # Sanitize title for printing (remove non-encodable chars)
+                safe_title = metadata['title'].encode(sys.stdout.encoding, errors='replace').decode(sys.stdout.encoding)
+                
+                print(f"[OK] Metadata extracted: {safe_title}")
                 print(f"   Duration: {metadata['duration_formatted']}")
                 print(f"   Chapters: {len(self.data['chapters'])}")
                 return True
                 
         except Exception as e:
-            print(f"❌ Error extracting metadata: {e}")
-            self.data['metadata'] = f"ERROR: {str(e)}"
+            print(f"[ERROR] Error extracting metadata: {e}")
+            self.data['metadata'] = None  # Set to None instead of error string to avoid TypeError
             return False
     
     def download_video(self, quality='480p'):
         """Download video for frame extraction"""
-        print(f"📥 Downloading video (quality: {quality})...")
+        print(f"[INFO] Downloading video (quality: {quality})...")
         
         video_file = self.output_dir / f"{self.video_id}.mp4"
         
@@ -244,21 +250,22 @@ class VideoExtractor:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
                 ydl.download([self.url])
             
-            print(f"✅ Video downloaded: {video_file}")
+            
+            print(f"[OK] Video downloaded: {video_file}")
             self.data['video_file'] = str(video_file)
             return True
             
         except Exception as e:
-            print(f"❌ Error downloading video: {e}")
+            print(f"[ERROR] Error downloading video: {e}")
             return False
     
     def extract_frames(self, interval_seconds=10):
         """Extract frames using ffmpeg (if available)"""
-        print(f"🎬 Extracting frames (every {interval_seconds}s)...")
+        print(f"[INFO] Extracting frames (every {interval_seconds}s)...")
         
         video_file = self.output_dir / "video.mp4"
         if not video_file.exists():
-            print("❌ Video file not found. Run download_video() first.")
+            print("[ERROR] Video file not found. Run download_video() first.")
             return False
         
         screenshots_dir = self.output_dir / "screenshots"
@@ -266,8 +273,10 @@ class VideoExtractor:
         
         # Check if ffmpeg is available
         ffmpeg_check = os.system("ffmpeg -version > nul 2>&1")
+        # Check if ffmpeg is available
+        ffmpeg_check = os.system("ffmpeg -version > nul 2>&1")
         if ffmpeg_check != 0:
-            print("⚠️  FFmpeg not found. Install from: https://ffmpeg.org/download.html")
+            print("[WARN] FFmpeg not found. Install from: https://ffmpeg.org/download.html")
             print("   Or use manual screenshot method instead.")
             return False
         
@@ -279,10 +288,10 @@ class VideoExtractor:
         
         if result == 0:
             frame_count = len(list(screenshots_dir.glob("*.jpg")))
-            print(f"✅ Extracted {frame_count} frames")
+            print(f"[OK] Extracted {frame_count} frames")
             return True
         else:
-            print("❌ Frame extraction failed")
+            print("[ERROR] Frame extraction failed")
             return False
     
     def format_timestamp(self, seconds):
@@ -301,7 +310,7 @@ class VideoExtractor:
         with open(summary_file, 'w', encoding='utf-8') as f:
             json.dump(self.data, f, indent=2, ensure_ascii=False)
         
-        print(f"\n📦 Summary saved: {summary_file}")
+        print(f"\n[OK] Summary saved: {summary_file}")
         
         # Create human-readable summary
         readme_file = self.output_dir / "README.txt"
@@ -327,12 +336,12 @@ class VideoExtractor:
                 f.write(f"- chapters.txt ({len(self.data['chapters'])} chapters)\n")
             f.write(f"- screenshots/ (video frames)\n")
         
-        print(f"📄 README saved: {readme_file}")
+        print(f"[OK] README saved: {readme_file}")
     
     def extract_all(self, download_video=False, extract_frames=False):
         """Run complete extraction pipeline"""
         print(f"\n{'='*60}")
-        print(f"🚀 STARTING ZERO-LOSS EXTRACTION")
+        print(f"STARTING ZERO-LOSS EXTRACTION")
         print(f"{'='*60}\n")
         
         # Step 1: Metadata
@@ -352,9 +361,12 @@ class VideoExtractor:
         # Step 5: Save summary
         self.save_summary()
         
+        # Step 5: Save summary
+        self.save_summary()
+        
         print(f"\n{'='*60}")
-        print(f"✅ EXTRACTION COMPLETE")
-        print(f"📁 Output directory: {self.output_dir}")
+        print(f"EXTRACTION COMPLETE")
+        print(f"Output directory: {self.output_dir}")
         print(f"{'='*60}\n")
         
         return self.data
@@ -364,7 +376,7 @@ def process_multiple_videos(urls, download_video=False, extract_frames=False):
     """Process multiple videos in batch"""
     results = []
     
-    print(f"\n🎯 Processing {len(urls)} videos...\n")
+    print(f"\nProcessing {len(urls)} videos...\n")
     
     for i, url in enumerate(urls, 1):
         print(f"\n{'#'*60}")
@@ -376,7 +388,7 @@ def process_multiple_videos(urls, download_video=False, extract_frames=False):
             result = extractor.extract_all(download_video, extract_frames)
             results.append(result)
         except Exception as e:
-            print(f"❌ Failed to process {url}: {e}")
+            print(f"[ERROR] Failed to process {url}: {e}")
             results.append({"url": url, "error": str(e)})
     
     # Save batch summary
@@ -384,23 +396,23 @@ def process_multiple_videos(urls, download_video=False, extract_frames=False):
     with open(batch_summary, 'w', encoding='utf-8') as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
     
+    with open(batch_summary, 'w', encoding='utf-8') as f:
+        json.dump(results, f, indent=2, ensure_ascii=False)
+    
     print(f"\n{'='*60}")
-    print(f"✅ BATCH PROCESSING COMPLETE")
-    print(f"📊 Processed: {len(results)} videos")
-    print(f"📁 Summary: {batch_summary}")
+    print(f"BATCH PROCESSING COMPLETE")
+    print(f"Processed: {len(results)} videos")
+    print(f"Summary: {batch_summary}")
     print(f"{'='*60}\n")
     
     return results
 
 
 if __name__ == "__main__":
-    print("""
-    ╔═══════════════════════════════════════════════════════════╗
-    ║         ZERO-LOSS YOUTUBE VIDEO EXTRACTOR                 ║
-    ║                                                           ║
-    ║  Extracts: Transcript + Metadata + Chapters + Frames     ║
-    ╚═══════════════════════════════════════════════════════════╝
-    """)
+    print("\n" + "="*60)
+    print("ZERO-LOSS YOUTUBE VIDEO EXTRACTOR")
+    print("Extracts: Transcript + Metadata + Chapters + Frames")
+    print("="*60 + "\n")
     
     # Check command line arguments
     if len(sys.argv) > 1:

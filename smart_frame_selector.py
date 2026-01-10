@@ -12,20 +12,37 @@ import json
 from datetime import datetime
 import time
 
+# OCR is OPTIONAL - Try EasyOCR first, then PaddleOCR, then continue without OCR
+OCR_ENGINE = None
+OCR_TYPE = None
+
 try:
-    from paddleocr import PaddleOCR
-    OCR_AVAILABLE = True
+    import easyocr
+    OCR_ENGINE = easyocr
+    OCR_TYPE = "EasyOCR"
 except ImportError:
-    OCR_AVAILABLE = False
-    print("⚠️  PaddleOCR not installed. Install with: pip install paddleocr")
+    try:
+        from paddleocr import PaddleOCR
+        OCR_ENGINE = PaddleOCR
+        OCR_TYPE = "PaddleOCR"
+    except ImportError:
+        OCR_ENGINE = None
+        OCR_TYPE = None
 
 
 class SmartFrameSelector:
     """
-    Intelligent frame selection based on measurable heuristics:
-    1. Activity detection (pixel changes)
-    2. Frame selection (code/sentence/length/last)
-    3. Explainable decisions
+    ZERO-LOSS Screenshot Capture System (Phase 1 - Paranoid Mode)
+    
+    Core Principle:
+    - Screenshots are PRIMARY source of truth
+    - OCR is OPTIONAL and NEVER influences capture decisions
+    - Pixel-based analysis is the authority
+    
+    Guarantees:
+    - Works perfectly with ZERO OCR installed
+    - Captures ALL meaningful visual changes
+    - Over-capture is intentional (Phase 2 handles consolidation)
     """
     
     def __init__(self, config=None):
@@ -40,15 +57,30 @@ class SmartFrameSelector:
             "sentence_endings": [".", "!", "?", ";"],
         }
         
-        if OCR_AVAILABLE:
+        # OCR is OPTIONAL - only for metadata/indexing, NEVER for capture decisions
+        self.ocr = None
+        self.ocr_type = None
+        
+        if OCR_ENGINE is not None:
             try:
-                self.ocr = PaddleOCR(use_angle_cls=True, lang='en', show_log=False)
-            except BaseException as e:
-                print(f"⚠️  PaddleOCR initialization failed: {e}")
-                print("    Continuing without OCR for frame selection.")
+                if OCR_TYPE == "EasyOCR":
+                    # EasyOCR initialization (silent mode)
+                    self.ocr = OCR_ENGINE.Reader(['en'], gpu=False, verbose=False)
+                    self.ocr_type = "EasyOCR"
+                    print(f"[INFO] EasyOCR initialized (optional - for metadata only)")
+                elif OCR_TYPE == "PaddleOCR":
+                    # PaddleOCR initialization
+                    self.ocr = OCR_ENGINE(use_angle_cls=True, lang='en', show_log=False)
+                    self.ocr_type = "PaddleOCR"
+                    print(f"[INFO] PaddleOCR initialized (optional - for metadata only)")
+            except Exception as e:
+                print(f"[WARNING] OCR initialization failed: {e}")
+                print(f"[INFO] Continuing WITHOUT OCR (pixel-based analysis only)")
                 self.ocr = None
+                self.ocr_type = None
         else:
-            self.ocr = None
+            print(f"[INFO] No OCR engine found - using pixel-based analysis only")
+            print(f"[INFO] System works perfectly without OCR!")
         
         self.activity_windows = []
         self.selected_frames = []
@@ -78,17 +110,32 @@ class SmartFrameSelector:
         return changed_pixels / total_pixels
     
     def extract_text_from_frame(self, frame):
-        """Extract text from frame using OCR"""
-        if not OCR_AVAILABLE or self.ocr is None:
-            return ""
+        """
+        Extract text from frame using OCR (OPTIONAL - for metadata only).
+        Returns empty string if OCR is not available.
+        """
+        if self.ocr is None:
+            return ""  # No OCR available - perfectly fine!
         
         try:
-            result = self.ocr.ocr(frame, cls=True)
-            if result and result[0]:
-                text_lines = [line[1][0] for line in result[0]]
-                return " ".join(text_lines)
-            return ""
+            if self.ocr_type == "EasyOCR":
+                # EasyOCR format
+                result = self.ocr.readtext(frame)
+                if result:
+                    text_lines = [detection[1] for detection in result]
+                    return " ".join(text_lines)
+                return ""
+            elif self.ocr_type == "PaddleOCR":
+                # PaddleOCR format
+                result = self.ocr.ocr(frame, cls=True)
+                if result and result[0]:
+                    text_lines = [line[1][0] for line in result[0]]
+                    return " ".join(text_lines)
+                return ""
+            else:
+                return ""
         except Exception as e:
+            # OCR failed - not a problem, continue without it
             return ""
     
     def has_code_pattern(self, text):
@@ -196,17 +243,17 @@ class SmartFrameSelector:
         output_dir.mkdir(parents=True, exist_ok=True)
         
         print(f"\n{'='*60}")
-        print(f"🎬 SMART SLIDE EXTRACTION (Zero-Loss Mode)")
+        print(f"SMART SLIDE EXTRACTION (Zero-Loss Mode)")
         print(f"{'='*60}")
         
-        # Configuration for slides (Paranoid/Zero-Loss Mode)
-        conf_sample_fps = 5.0        # Check 5 frames per second (High Precision)
-        conf_diff_threshold = 0.0005 # 0.05% change triggers new slide (Extremely Sensitive)
-        conf_stability_wait = 2      # Fast capture (0.4s stability)
+        # Configuration for slides (HYPER-SENSITIVE / PARANOID MODE)
+        conf_sample_fps = 10.0       # Check 10 frames per second (Extreme Precision)
+        conf_diff_threshold = 0.0001 # 0.01% change triggers new slide (Micro-Sensitivity)
+        conf_stability_wait = 1      # Instant capture (0.1s stability)
         
         cap = cv2.VideoCapture(str(video_path))
         if not cap.isOpened():
-            print(f"❌ Failed: {video_path}")
+            print(f"[ERROR] Failed: {video_path}")
             return []
             
         fps = cap.get(cv2.CAP_PROP_FPS)
@@ -246,7 +293,7 @@ class SmartFrameSelector:
                 last_saved_frame = frame.copy()
                 last_saved_gray = gray.copy()
                 self._save_frame(frame, 1, current_time, output_dir, results, "First slide")
-                print(f"✅ Slide 1 captured at {self._format_time(current_time)}")
+                print(f"[OK] Slide 1 captured at {self._format_time(current_time)}")
                 continue
             
             # Compare with LAST SAVED frame (Detect Content Change)
@@ -283,7 +330,7 @@ class SmartFrameSelector:
                 if stable_counter >= 2: # Quick capture
                     frame_id = len(results) + 1
                     self._save_frame(potential_frame, frame_id, current_time, output_dir, results, f"New Content ({change_ratio*100:.1f}%)")
-                    print(f"✅ Slide {frame_id} captured at {self._format_time(current_time)}")
+                    print(f"[OK] Slide {frame_id} captured at {self._format_time(current_time)}")
                     
                     # Update "Last Saved"
                     last_saved_frame = potential_frame
@@ -302,7 +349,7 @@ class SmartFrameSelector:
         
         self._save_report(results, output_dir / "selection_report.txt")
         print(f"{'='*60}")
-        print(f"✅ Extracted {len(results)} slides.")
+        print(f"[OK] Extracted {len(results)} slides.")
         print(f"📁 {output_dir}")
         print(f"{'='*60}\n")
         return results
@@ -312,15 +359,20 @@ class SmartFrameSelector:
         path = output_dir / filename
         cv2.imwrite(str(path), frame)
         
-        # OCR if available
+        # OCR is OPTIONAL - only for metadata/indexing
         text = ""
-        if OCR_AVAILABLE and self.ocr:
+        if self.ocr is not None:
             try:
-                # Reuse existing extract method or simple call
-                ocr_res = self.ocr.ocr(frame, cls=True)
-                if ocr_res and ocr_res[0]:
-                    text = " ".join([line[1][0] for line in ocr_res[0]])
-            except: pass
+                if self.ocr_type == "EasyOCR":
+                    ocr_res = self.ocr.readtext(frame)
+                    if ocr_res:
+                        text = " ".join([detection[1] for detection in ocr_res])
+                elif self.ocr_type == "PaddleOCR":
+                    ocr_res = self.ocr.ocr(frame, cls=True)
+                    if ocr_res and ocr_res[0]:
+                        text = " ".join([line[1][0] for line in ocr_res[0]])
+            except:
+                pass  # OCR failed - not a problem
 
         results.append({
             'frame_id': frame_id,
@@ -376,14 +428,11 @@ def main():
     """Example usage"""
     import sys
     
-    print("""
-    ╔═══════════════════════════════════════════════════════════╗
-    ║         INTELLIGENT FRAME SELECTOR                        ║
-    ║                                                           ║
-    ║  Captures frames during activity and selects the          ║
-    ║  "most complete" frame using measurable heuristics        ║
-    ╚═══════════════════════════════════════════════════════════╝
-    """)
+    print("\n" + "="*60)
+    print("INTELLIGENT FRAME SELECTOR")
+    print("Captures frames during activity and selects the")
+    print('"most complete" frame using measurable heuristics')
+    print("="*60 + "\n")
     
     if len(sys.argv) < 2:
         print("USAGE:")
@@ -405,7 +454,7 @@ results = selector.process_video("video.mp4", "output_frames")
     selector = SmartFrameSelector()
     results = selector.process_video(video_path, output_dir)
     
-    print(f"\n✅ Done! Check {output_dir}/ for results.")
+    print(f"\n[OK] Done! Check {output_dir}/ for results.")
 
 
 if __name__ == "__main__":

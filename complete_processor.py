@@ -5,6 +5,7 @@ Combines YouTube extraction with smart frame selection
 
 from extract_all import VideoExtractor
 from smart_frame_selector import SmartFrameSelector
+from screenshot_consolidator import ScreenshotConsolidator
 from pathlib import Path
 import json
 
@@ -22,6 +23,7 @@ class CompleteVideoProcessor:
     def __init__(self):
         self.extractor = None
         self.selector = SmartFrameSelector()
+        self.consolidator = ScreenshotConsolidator()
     
     def process_youtube_video(self, url, use_smart_selection=True):
         """
@@ -36,72 +38,109 @@ class CompleteVideoProcessor:
             Complete processing results
         """
         print(f"\n{'='*70}")
-        print(f"🚀 COMPLETE ZERO-LOSS VIDEO PROCESSING")
+        print(f"COMPLETE ZERO-LOSS VIDEO PROCESSING")
         print(f"{'='*70}\n")
         
         # Step 1: Extract transcript and metadata
-        print("📝 STEP 1: Extracting transcript and metadata...")
+        print("STEP 1: Extracting transcript and metadata...")
         self.extractor = VideoExtractor(url)
         self.extractor.extract_transcript()
         self.extractor.extract_metadata()
         
         video_title = self.extractor.data['metadata']['title'] if self.extractor.data['metadata'] else "Unknown"
-        print(f"✅ Video: {video_title}\n")
+        
+        # Sanitize for printing
+        import sys
+        if isinstance(video_title, str):
+            safe_title = video_title.encode(sys.stdout.encoding, errors='replace').decode(sys.stdout.encoding)
+        else:
+            safe_title = str(video_title)
+            
+        print(f"[OK] Video: {safe_title}\n")
         
         # Step 2: Download video
-        print("📥 STEP 2: Downloading video...")
+        print("STEP 2: Downloading video...")
         if not self.extractor.download_video():
-            print("❌ Failed to download video")
+            print("[ERROR] Failed to download video")
             return None
-        print("✅ Video downloaded\n")
+        print("[OK] Video downloaded\n")
         
         # Step 3: Frame selection
         if use_smart_selection:
-            print("🎬 STEP 3: Intelligent frame selection...")
-            print("   (Activity detection + best frame selection)\n")
+            print("STEP 3: Intelligent frame selection (PHASE 1 - Paranoid Capture)...")
+            print("   (Activity detection + capturing ALL intermediate states)\n")
             
-            video_file = self.extractor.output_dir / "video.mp4"
+            # Get video file path from extractor data or fallback
+            if self.extractor.data.get('video_file'):
+                video_file = Path(self.extractor.data['video_file'])
+            else:
+                # Try finding any mp4 in the directory
+                mp4s = list(self.extractor.output_dir.glob("*.mp4"))
+                if mp4s:
+                    video_file = mp4s[0]
+                else:
+                    video_file = self.extractor.output_dir / "video.mp4"
+            
+            print(f"[INFO] Processing video file: {video_file.name}")
             screenshots_dir = self.extractor.output_dir / "screenshots_smart"
             
             results = self.selector.process_video(video_file, screenshots_dir)
             
-            print(f"✅ Selected {len(results)} frames from activity windows\n")
+            print(f"[OK] Phase 1 complete: Captured {len(results)} frames (including intermediates)\n")
+            
+            # PHASE 2: POST-CAPTURE CONSOLIDATION
+            print("STEP 3.5: Post-capture consolidation (PHASE 2 - Zero-Loss Filtering)...")
+            print("   (Removing redundant 33%, 66% intermediate states)\n")
+            
+            consolidation_result = self.consolidator.consolidate(screenshots_dir)
+            
+            if consolidation_result:
+                print(f"[OK] Phase 2 complete: Reduced to {consolidation_result['stats']['final_count']} unique screenshots\n")
+                print(f"   Removed {consolidation_result['stats']['redundant_removed']} redundant intermediates")
+                print(f"   Consolidated: {consolidation_result['output_dir']}\n")
+            
         
         else:
-            print("🎬 STEP 3: Simple interval-based frame extraction...")
+            print("STEP 3: Simple interval-based frame extraction...")
             self.extractor.extract_frames(interval_seconds=10)
-            print("✅ Frames extracted\n")
+            print("[OK] Frames extracted\n")
         
         # Step 4: OCR on selected frames
-        print("🔍 STEP 4: Running OCR on selected frames...")
+        print("STEP 4: Running OCR on selected frames...")
         
         if use_smart_selection:
             from ocr_processor import OCRProcessor
             processor = OCRProcessor()
             ocr_results = processor.process_directory(screenshots_dir)
-            print("✅ OCR complete\n")
+            print("[OK] OCR complete\n")
         
         # Step 5: Generate complete report
-        print("📊 STEP 5: Generating complete report...")
+        print("STEP 5: Generating complete report...")
         self._generate_complete_report(use_smart_selection)
-        print("✅ Report generated\n")
+        print("[OK] Report generated\n")
         
         print(f"{'='*70}")
-        print(f"✅ PROCESSING COMPLETE")
+        print(f"PROCESSING COMPLETE")
         print(f"{'='*70}")
-        print(f"📁 Output directory: {self.extractor.output_dir}")
+        print(f"Output directory: {self.extractor.output_dir}")
         print(f"\nFiles created:")
-        print(f"  📝 transcript.txt - Full transcript")
-        print(f"  📊 metadata.json - Video details")
+        print(f"  transcript.txt - Full transcript")
+        print(f"  metadata.json - Video details")
         
         if use_smart_selection:
-            print(f"  🎬 screenshots_smart/ - Intelligently selected frames")
-            print(f"  📋 selection_report.txt - Frame selection explanations")
+            print(f"\n  TWO-PHASE SCREENSHOT SYSTEM:")
+            print(f"     Phase 1 (Paranoid Capture):")
+            print(f"       screenshots_smart/ - All captured frames (including intermediates)")
+            print(f"       selection_report.txt - Capture log")
+            print(f"     Phase 2 (Zero-Loss Consolidation):")
+            print(f"       screenshots_smart_consolidated/ - Final unique screenshots")
+            print(f"       consolidation_report.json - Redundancy analysis")
+            print(f"       consolidation_report.txt - Human-readable report")
         else:
-            print(f"  🎬 screenshots/ - All frames (interval-based)")
+            print(f"  screenshots/ - All frames (interval-based)")
         
-        print(f"  🔍 ocr_text.txt - Extracted text from frames")
-        print(f"  📄 complete_report.md - Full analysis")
+        print(f"  ocr_text.txt - Extracted text from frames")
+        print(f"  complete_report.md - Full analysis")
         print(f"{'='*70}\n")
         
         return {
@@ -200,13 +239,10 @@ def main():
     """Interactive CLI"""
     import sys
     
-    print("""
-    ╔═══════════════════════════════════════════════════════════╗
-    ║     COMPLETE ZERO-LOSS VIDEO PROCESSOR                    ║
-    ║                                                           ║
-    ║  YouTube Extraction + Intelligent Frame Selection         ║
-    ╚═══════════════════════════════════════════════════════════╝
-    """)
+    print("\n" + "="*70)
+    print("COMPLETE ZERO-LOSS VIDEO PROCESSOR")
+    print("YouTube Extraction + Intelligent Frame Selection")
+    print("="*70 + "\n")
     
     if len(sys.argv) < 2:
         print("\nUSAGE:")
@@ -226,7 +262,7 @@ def main():
     result = processor.process_youtube_video(url, use_smart_selection=use_smart)
     
     if result:
-        print(f"\n✅ Processing complete!")
+        print(f"\n[OK] Processing complete!")
         print(f"   Output: {result['output_dir']}")
 
 
