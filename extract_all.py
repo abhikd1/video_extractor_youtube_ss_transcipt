@@ -217,16 +217,27 @@ class VideoExtractor:
             self.data['metadata'] = f"ERROR: {str(e)}"
             return False
     
-    def download_video(self, quality='720p'):
+    def download_video(self, quality='480p'):
         """Download video for frame extraction"""
         print(f"📥 Downloading video (quality: {quality})...")
         
-        video_file = self.output_dir / "video.mp4"
+        video_file = self.output_dir / f"{self.video_id}.mp4"
+        
+        # Quality mapping
+        quality_map = {
+            '480p': 480,
+            '720p': 720,
+            '1080p': 1080
+        }
+        max_height = quality_map.get(quality, 480)
         
         ydl_opts = {
-            'format': 'bestvideo[height<=720]+bestaudio/best[height<=720]',
+            # Try to get single file format first (no merging needed)
+            # If not available, merge video+audio
+            'format': f'best[height<={max_height}][ext=mp4]/bestvideo[height<={max_height}]+bestaudio/best[height<={max_height}]',
             'outtmpl': str(video_file),
             'quiet': False,
+            'merge_output_format': 'mp4',
         }
         
         try:

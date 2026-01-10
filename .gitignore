@@ -16,3 +16,7 @@ extracted_videos/*/screenshots/
 # Ignore logs
 logs/
 *.log
+
+extracted_videos/
+
+browser_session_chatgpt/

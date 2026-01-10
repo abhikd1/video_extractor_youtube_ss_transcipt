@@ -1,0 +1,156 @@
+name: Zero-Loss Video Extraction System
+description: |
+  Complete automated system for video extraction, intelligent frame capture, OCR, coverage verification,
+  missing frame recovery, and AI summarization. Ensures 99.9% visual coverage using Groq AI with heuristic
+  fallback and temporary low-res buffer. Fully MCP/Antigravity compatible.
+version: 1.0.0
+
+environment:
+  variables:
+    GROQ_API_KEY: "<SET_YOUR_GROQ_API_KEY>"
+    VIDEO_ID: "<SET_VIDEO_ID>"
+    TEMP_BUFFER_DIR: ".temp_visual_buffer"
+
+existing_files:
+  - extract_all.py: "Extracts video + metadata.json + transcript.json + transcript.txt"
+  - smart_frame_selector.py: "Captures intelligent frames into screenshots_smart/"
+  - ocr_processor.py: "Generates ocr_results.json (optional, may not exist)"
+  - complete_processor.py: "Generates complete_report.md"
+  - complete_study_workflow.py: "Optional AI summarization to FINAL_COMPLETE_STUDY_MATERIAL.md"
+
+new_files:
+  - coverage_verifier.py: |
+      "Groq integration for coverage check
+       - Primary model: mixtral-8x7b-32768
+       - Fallback model: llama3-70b-8192
+       - ±5 second timestamp window
+       - Heuristic fallback: 
+         1) minimum screenshots count
+         2) transcript duration / screenshot ratio
+         3) OCR coverage ≥ X%
+         4) Confidence reduction if OCR missing
+       - Output: coverage_verification.json {coverage_complete, missing_timestamps, confidence}"
+  - temp_buffer_manager.py: |
+      "FFmpeg-based low-res backup & recovery
+       - Resolution: 320x180, FPS: 0.1, quality: 5
+       - Stores frames in TEMP_BUFFER_DIR inside video folder
+       - Extracts missing frames at timestamps from coverage_verification.json
+       - Auto cleanup after extraction
+       - ≤15MB per hour video storage"
+
+workflow:
+  1. Run extract_all.py <VIDEO_URL>
+     output:
+       - extracted_videos/VIDEO_ID/metadata.json
+       - extracted_videos/VIDEO_ID/transcript.json
+       - extracted_videos/VIDEO_ID/transcript.txt
+
+  2. Run smart_frame_selector.py
+     output:
+       - extracted_videos/VIDEO_ID/screenshots_smart/ (20-40 HQ frames)
+
+  3. Run ocr_processor.py
+     output:
+       - extracted_videos/VIDEO_ID/ocr_results.json (optional)
+
+  4. Run coverage_verifier.py
+     output:
+       - extracted_videos/VIDEO_ID/coverage_verification.json
+       - Fields: 
+           coverage_complete: true/false
+           missing_timestamps: [seconds]
+           confidence: 0.0-1.0
+
+  5. If coverage_complete == false:
+       - Run TempBufferManager:
+           - create_backup()
+           - extract_missing_frames(missing_timestamps)
+           - delete_backup()
+       - Output: missing frames added to screenshots_smart/
+
+  6. Run complete_processor.py
+     output:
+       - extracted_videos/VIDEO_ID/complete_report.md
+
+  7. Optional: Run complete_study_workflow.py
+     output:
+       - FINAL_COMPLETE_STUDY_MATERIAL.md
+
+integration_rules:
+  - coverage_verifier.py must run after ocr_processor.py
+  - temp_buffer_manager.py runs only if missing_timestamps exist
+  - All outputs are JSON or Markdown
+  - No manual intervention required
+  - Folder structure:
+      extracted_videos/VIDEO_ID/
+        ├── metadata.json
+        ├── transcript.json
+        ├── transcript.txt
+        ├── screenshots_smart/
+        ├── ocr_results.json (optional)
+        ├── coverage_verification.json
+        ├── complete_report.md
+        └── .temp_visual_buffer/ (temporary, deleted after recovery)
+
+performance_targets:
+  - 1-hour video: 4-5 minutes processing
+  - screenshots_smart/: 20-40 MB per video
+  - Coverage: ≥99.9% visual guarantee
+  - Temporary buffer: ≤15 MB/hour video
+  - Fully automated, MCP-compliant
+
+validation_checks:
+  - coverage_verification.json exists
+  - coverage_complete == true or missing frames handled
+  - screenshots_smart/ contains all frames
+  - complete_report.md exists
+  - FINAL_COMPLETE_STUDY_MATERIAL.md exists if optional summarization is run
+  - All timestamps verified ±5 seconds
+
+heuristic_fallback_logic:
+  - If Groq fails or unavailable:
+      1. Screenshot density: duration / screenshot_count ≤ 120 seconds
+      2. Scene gap rule: No transcript segment > 180s without screenshot within ±5s
+      3. OCR coverage: If OCR exists, ≥30% screenshots contain text
+      4. Visual cue coverage: All segments with visual keywords have nearby screenshots
+      - If all satisfied → coverage_complete = true
+      - Confidence capped at 0.92 for heuristic-only mode
+      - OCR missing → confidence - 0.05 (but never fail)
+
+groq_model_selection:
+  primary: mixtral-8x7b-32768
+  fallback: llama3-70b-8192
+  temperature: 0.2
+  auto_select_based_on_availability: true
+
+temporary_buffer:
+  location: extracted_videos/VIDEO_ID/.temp_visual_buffer/
+  resolution: 320x180
+  fps: 0.1
+  quality: 5
+  max_storage: 15MB per hour video
+  auto_cleanup: true
+
+mcp_semantics:
+  - video-source-mcp: metadata.json + video file
+  - transcript-anchor-mcp: transcript.json
+  - visual-cue-mcp: screenshots_smart/
+  - coverage-verification-mcp: coverage_verifier.py
+  - temp-visual-buffer-mcp: temp_buffer_manager.py
+  - final-knowledge-mcp: complete_report.md
+
+api_requirements:
+  - GROQ_API_KEY environment variable required
+  - FFmpeg installed and in PATH
+  - Python 3.8+
+  - Dependencies: requests, pathlib, json, subprocess, shutil
+
+zero_loss_guarantee:
+  - Transcript is time authority
+  - Screenshots are intentional HQ frames
+  - OCR is supporting evidence (optional)
+  - ±5 second matching window
+  - Groq semantic reasoning + heuristic validation
+  - Temporary buffer for gap recovery
+  - No visual information discarded
+  - 99.9% coverage target

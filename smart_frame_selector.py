@@ -41,7 +41,12 @@ class SmartFrameSelector:
         }
         
         if OCR_AVAILABLE:
-            self.ocr = PaddleOCR(use_angle_cls=True, lang='en', show_log=False)
+            try:
+                self.ocr = PaddleOCR(use_angle_cls=True, lang='en', show_log=False)
+            except BaseException as e:
+                print(f"⚠️  PaddleOCR initialization failed: {e}")
+                print("    Continuing without OCR for frame selection.")
+                self.ocr = None
         else:
             self.ocr = None
         
@@ -183,50 +188,46 @@ class SmartFrameSelector:
     
     def process_video(self, video_path, output_dir):
         """
-        Process video and extract intelligent frames
-        
-        Returns:
-            List of selected frames with explanations
+        Process video and extract frames based on CONTENT CHANGE (Slide Mode).
+        Captures a frame whenever it differs significantly from the last captured frame.
         """
         video_path = Path(video_path)
         output_dir = Path(output_dir)
         output_dir.mkdir(parents=True, exist_ok=True)
         
         print(f"\n{'='*60}")
-        print(f"🎬 INTELLIGENT FRAME SELECTION")
+        print(f"🎬 SMART SLIDE EXTRACTION (Zero-Loss Mode)")
         print(f"{'='*60}")
-        print(f"Video: {video_path.name}")
-        print(f"Output: {output_dir}")
-        print(f"\nConfiguration:")
-        print(f"  Sample FPS: {self.config['sample_fps']}")
-        print(f"  Activity threshold: {self.config['activity_threshold']*100}%")
-        print(f"  Inactivity timeout: {self.config['inactivity_timeout']}s")
-        print(f"{'='*60}\n")
         
-        # Open video
+        # Configuration for slides (Paranoid/Zero-Loss Mode)
+        conf_sample_fps = 5.0        # Check 5 frames per second (High Precision)
+        conf_diff_threshold = 0.0005 # 0.05% change triggers new slide (Extremely Sensitive)
+        conf_stability_wait = 2      # Fast capture (0.4s stability)
+        
         cap = cv2.VideoCapture(str(video_path))
         if not cap.isOpened():
-            print(f"❌ Failed to open video: {video_path}")
+            print(f"❌ Failed: {video_path}")
             return []
-        
+            
         fps = cap.get(cv2.CAP_PROP_FPS)
         total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-        duration = total_frames / fps
         
-        print(f"📊 Video info:")
-        print(f"   FPS: {fps:.2f}")
-        print(f"   Total frames: {total_frames}")
-        print(f"   Duration: {duration:.2f}s")
-        print(f"   Sample interval: {int(fps / self.config['sample_fps'])} frames\n")
+        sample_interval = int(fps / conf_sample_fps)
+        if sample_interval < 1: sample_interval = 1
         
-        # Processing variables
-        frame_interval = int(fps / self.config['sample_fps'])
-        frame_count = 0
-        sampled_count = 0
-        current_window = []
-        window_start_time = None
-        
+        print(f"Video: {video_path.name}")
+        print(f"Frames: {total_frames} | FPS: {fps}")
+        print(f"Logic: Capture unique slides (Threshold: {conf_diff_threshold*100}%)")
+        print(f"{'-'*60}")
+
         results = []
+        frame_count = 0
+        last_saved_frame = None
+        last_saved_gray = None
+        
+        # Stability tracking
+        potential_frame = None
+        stable_counter = 0
         
         while True:
             ret, frame = cap.read()
@@ -234,147 +235,107 @@ class SmartFrameSelector:
                 break
             
             frame_count += 1
-            
-            # Sample frames at configured FPS
-            if frame_count % frame_interval != 0:
+            if frame_count % sample_interval != 0:
                 continue
-            
-            sampled_count += 1
+                
+            gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
             current_time = frame_count / fps
             
-            # Calculate pixel change
-            pixel_change = self.calculate_pixel_change(self.last_frame, frame)
+            # If start, save first frame
+            if last_saved_frame is None:
+                last_saved_frame = frame.copy()
+                last_saved_gray = gray.copy()
+                self._save_frame(frame, 1, current_time, output_dir, results, "First slide")
+                print(f"✅ Slide 1 captured at {self._format_time(current_time)}")
+                continue
             
-            # Detect activity
-            is_active = pixel_change > self.config['activity_threshold']
+            # Compare with LAST SAVED frame (Detect Content Change)
+            # We compute diff manually here to be efficient
+            diff = cv2.absdiff(gray, last_saved_gray)
+            _, thresh = cv2.threshold(diff, 30, 255, cv2.THRESH_BINARY)
+            change_pixels = np.count_nonzero(thresh)
+            change_ratio = change_pixels / gray.size
             
-            if is_active:
-                # Activity detected
-                if not current_window:
-                    # Start new window
-                    window_start_time = current_time
-                    print(f"🟢 Activity started at {self._format_time(current_time)}")
+            if change_ratio > conf_diff_threshold:
+                # Content is DIFFERENT from last saved slide.
+                # Now check if it is STABLE (not a transition/blur)
                 
-                # Add frame to window
-                current_window.append({
-                    'frame': frame.copy(),
-                    'frame_id': sampled_count,
-                    'timestamp': current_time,
-                    'pixel_change': pixel_change
-                })
-                
-                self.last_activity_time = current_time
-            
-            else:
-                # No activity
-                if current_window:
-                    # Check if window should end
-                    time_since_activity = current_time - self.last_activity_time
+                if potential_frame is None:
+                    # New potential slide candidate
+                    potential_frame = frame.copy()
+                    potential_gray = gray.copy()
+                    stable_counter = 1
+                else:
+                    # Check if this frame is similar to potential frame (Stability check)
+                    p_diff = cv2.absdiff(gray, potential_gray)
+                    _, p_thresh = cv2.threshold(p_diff, 30, 255, cv2.THRESH_BINARY)
+                    p_change = np.count_nonzero(p_thresh) / gray.size
                     
-                    if time_since_activity >= self.config['inactivity_timeout']:
-                        # End window and select best frame
-                        window_end_time = current_time
-                        window_duration = window_end_time - window_start_time
-                        
-                        print(f"🔴 Activity ended at {self._format_time(window_end_time)}")
-                        print(f"   Window: {window_duration:.1f}s, {len(current_window)} frames")
-                        
-                        # Select best frame
-                        selected, reason, alternative = self.select_best_frame(current_window)
-                        
-                        if selected:
-                            # Save selected frame
-                            frame_filename = f"frame_{selected['frame_id']:04d}.jpg"
-                            frame_path = output_dir / frame_filename
-                            cv2.imwrite(str(frame_path), selected['frame'])
-                            
-                            result = {
-                                'frame_id': selected['frame_id'],
-                                'filename': frame_filename,
-                                'timestamp': selected['timestamp'],
-                                'timestamp_formatted': self._format_time(selected['timestamp']),
-                                'window_start': self._format_time(window_start_time),
-                                'window_end': self._format_time(window_end_time),
-                                'window_duration': window_duration,
-                                'window_frames': len(current_window),
-                                'selection_reason': reason,
-                                'alternative': alternative,
-                                'ocr_text': selected.get('ocr_text', ''),
-                                'pixel_change': selected['pixel_change']
-                            }
-                            
-                            results.append(result)
-                            
-                            print(f"   ✅ Selected: {frame_filename}")
-                            print(f"   Reason: {reason}")
-                            if alternative:
-                                print(f"   Alternative: frame_{alternative['frame_id']:04d} ({alternative['reason']})")
-                            print()
-                        
-                        # Reset window
-                        current_window = []
-                        window_start_time = None
-            
-            self.last_frame = frame.copy()
-            
-            # Progress indicator
-            if sampled_count % 100 == 0:
-                progress = (frame_count / total_frames) * 100
-                print(f"   Processing... {progress:.1f}% ({sampled_count} frames sampled)")
-        
+                    if p_change < 0.002: # 0.2% variance allowed (Very stable)
+                        stable_counter += 1
+                    else:
+                        # Resets, unstable (scrolling?)
+                        potential_frame = frame.copy()
+                        potential_gray = gray.copy()
+                        stable_counter = 1 # Restart stability count
+                
+                # If stable for enough samples, SAVE IT
+                if stable_counter >= 2: # Quick capture
+                    frame_id = len(results) + 1
+                    self._save_frame(potential_frame, frame_id, current_time, output_dir, results, f"New Content ({change_ratio*100:.1f}%)")
+                    print(f"✅ Slide {frame_id} captured at {self._format_time(current_time)}")
+                    
+                    # Update "Last Saved"
+                    last_saved_frame = potential_frame
+                    last_saved_gray = potential_gray
+                    potential_frame = None
+                    stable_counter = 0
+            else:
+                # Content is same as last saved. Reset potential.
+                potential_frame = None
+                stable_counter = 0
+
+            if frame_count % (sample_interval * 100) == 0:
+                 print(f"   Scanning... {frame_count/total_frames*100:.1f}%")
+
         cap.release()
         
-        # Handle any remaining window
-        if current_window:
-            print(f"🔴 Processing final window...")
-            selected, reason, alternative = self.select_best_frame(current_window)
-            
-            if selected:
-                frame_filename = f"frame_{selected['frame_id']:04d}.jpg"
-                frame_path = output_dir / frame_filename
-                cv2.imwrite(str(frame_path), selected['frame'])
-                
-                result = {
-                    'frame_id': selected['frame_id'],
-                    'filename': frame_filename,
-                    'timestamp': selected['timestamp'],
-                    'timestamp_formatted': self._format_time(selected['timestamp']),
-                    'window_start': self._format_time(window_start_time),
-                    'window_end': self._format_time(duration),
-                    'window_duration': duration - window_start_time,
-                    'window_frames': len(current_window),
-                    'selection_reason': reason,
-                    'alternative': alternative,
-                    'ocr_text': selected.get('ocr_text', ''),
-                    'pixel_change': selected['pixel_change']
-                }
-                
-                results.append(result)
-                print(f"   ✅ Selected: {frame_filename} ({reason})")
-        
-        # Save results
-        results_file = output_dir / "selection_report.json"
-        with open(results_file, 'w', encoding='utf-8') as f:
-            json.dump(results, f, indent=2, ensure_ascii=False)
-        
-        # Save human-readable report
-        report_file = output_dir / "selection_report.txt"
-        self._save_report(results, report_file)
-        
-        print(f"\n{'='*60}")
-        print(f"✅ PROCESSING COMPLETE")
+        self._save_report(results, output_dir / "selection_report.txt")
         print(f"{'='*60}")
-        print(f"Total frames sampled: {sampled_count}")
-        print(f"Activity windows detected: {len(results)}")
-        print(f"Frames selected: {len(results)}")
-        print(f"Compression ratio: {sampled_count}/{len(results)} = {sampled_count/max(len(results),1):.1f}x")
-        print(f"\nOutput:")
-        print(f"  📁 Frames: {output_dir}")
-        print(f"  📊 Report: {results_file}")
-        print(f"  📄 Summary: {report_file}")
+        print(f"✅ Extracted {len(results)} slides.")
+        print(f"📁 {output_dir}")
         print(f"{'='*60}\n")
-        
         return results
+
+    def _save_frame(self, frame, frame_id, timestamp, output_dir, results, reason):
+        filename = f"frame_{frame_id:04d}.jpg"
+        path = output_dir / filename
+        cv2.imwrite(str(path), frame)
+        
+        # OCR if available
+        text = ""
+        if OCR_AVAILABLE and self.ocr:
+            try:
+                # Reuse existing extract method or simple call
+                ocr_res = self.ocr.ocr(frame, cls=True)
+                if ocr_res and ocr_res[0]:
+                    text = " ".join([line[1][0] for line in ocr_res[0]])
+            except: pass
+
+        results.append({
+            'frame_id': frame_id,
+            'filename': filename,
+            'timestamp': timestamp,
+            'timestamp_formatted': self._format_time(timestamp),
+            'selection_reason': reason,
+            'ocr_text': text,
+            'window_start': self._format_time(timestamp), # Compat fields
+            'window_end': self._format_time(timestamp),
+            'window_duration': 0,
+            'window_frames': 1,
+            'alternative': None,
+            'pixel_change': 0
+        })
     
     def _format_time(self, seconds):
         """Format seconds as HH:MM:SS"""
