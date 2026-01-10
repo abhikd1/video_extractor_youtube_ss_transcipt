@@ -21,10 +21,10 @@ class ScreenshotConsolidator:
     def __init__(self, config=None):
         self.config = config or {
             "max_group_gap_seconds": 15.0,
-            "min_ssim_similarity": 0.75,      # Aggressive Subset: 75% match is enough IF it's a subset
+            "min_ssim_similarity": 0.90,      # Strict: MCQ questions must match 90%
             "min_content_increase": 0.0,
-            "max_content_loss": 0.01,
-            "global_dedupe_ssim": 0.85,       # Aggressive Dedupe: 85% sim is duplicate IF it's a subset
+            "max_content_loss": 0.005,        # Paranoid: 0.5% loss = Keep frame
+            "global_dedupe_ssim": 0.95,       
             "max_consecutive_gap": 10.0,
             "edge_based_dedupe": True,
             "edge_threshold": 50,

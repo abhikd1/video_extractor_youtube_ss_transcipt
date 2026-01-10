@@ -246,10 +246,10 @@ class SmartFrameSelector:
         print(f"SMART SLIDE EXTRACTION (Zero-Loss Mode)")
         print(f"{'='*60}")
         
-        # Configuration for slides (HYPER-SENSITIVE / PARANOID MODE)
-        conf_sample_fps = 10.0       # Check 10 frames per second (Extreme Precision)
-        conf_diff_threshold = 0.0001 # 0.01% change triggers new slide (Micro-Sensitivity)
-        conf_stability_wait = 1      # Instant capture (0.1s stability)
+        # Configuration for slides (BALANCED MODE)
+        conf_sample_fps = 2.0        # Check 2 frames per second (Reasonable)
+        conf_diff_threshold = 0.005  # 0.5% change triggers new slide (Ignores noise)
+        conf_stability_wait = 1      # Instant capture (0.5s stability)
         
         cap = cv2.VideoCapture(str(video_path))
         if not cap.isOpened():
@@ -304,6 +304,12 @@ class SmartFrameSelector:
             change_ratio = change_pixels / gray.size
             
             if change_ratio > conf_diff_threshold:
+                # Minimum Interval Check: Don't capture too frequently (e.g. < 2s)
+                # unless it's a MAJOR change (e.g. > 30% of screen)
+                time_since_last = current_time - (results[-1]['timestamp'] if results else 0)
+                if time_since_last < 2.0 and change_ratio < 0.30:
+                    continue
+
                 # Content is DIFFERENT from last saved slide.
                 # Now check if it is STABLE (not a transition/blur)
                 
@@ -350,7 +356,7 @@ class SmartFrameSelector:
         self._save_report(results, output_dir / "selection_report.txt")
         print(f"{'='*60}")
         print(f"[OK] Extracted {len(results)} slides.")
-        print(f"📁 {output_dir}")
+        print(f"   {output_dir}")
         print(f"{'='*60}\n")
         return results
 
