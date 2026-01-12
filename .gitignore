@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Project Specific
+browser_session/
+extracted_videos/
+runs/
+*.mp4
+*.mkv
+*.png
+*.jpg
+*.jpeg
+
+# Ignore logs
+logs/
+*.log
+
+browser_session_chatgpt/
