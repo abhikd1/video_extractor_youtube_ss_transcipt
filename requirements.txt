@@ -1,0 +1,11 @@
+# Core dependencies for video extraction
+youtube-transcript-api>=0.6.0
+yt-dlp>=2023.0.0
+
+# OCR engines (install at least one)
+paddleocr>=2.7.0  # Recommended - best accuracy (Requires C++ Build Tools on Windows)
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0

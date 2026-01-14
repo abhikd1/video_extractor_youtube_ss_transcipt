@@ -1,0 +1,2218 @@
+INTELLIGENT FRAME SELECTION REPORT
+============================================================
+
+FRAME 1/223
+------------------------------------------------------------
+Selected: frame_0001.jpg
+Timestamp: 00:00:00
+Window: 00:00:00 - 00:00:00 (0.0s, 1 frames)
+Reason: First slide
+
+Extracted text:
+2
+
+FRAME 2/223
+------------------------------------------------------------
+Selected: frame_0002.jpg
+Timestamp: 00:00:02
+Window: 00:00:02 - 00:00:02 (0.0s, 1 frames)
+Reason: New Content (8.0%)
+
+Extracted text:
+JS LIBRARY_ 8 for build
+
+FRAME 3/223
+------------------------------------------------------------
+Selected: frame_0003.jpg
+Timestamp: 00:00:03
+Window: 00:00:03 - 00:00:03 (0.0s, 1 frames)
+Reason: New Content (2.3%)
+
+Extracted text:
+JS LIBRARY for building Uls 8
+
+FRAME 4/223
+------------------------------------------------------------
+Selected: frame_0004.jpg
+Timestamp: 00:00:04
+Window: 00:00:04 - 00:00:04 (0.0s, 1 frames)
+Reason: New Content (7.4%)
+
+Extracted text:
+17 833
+
+FRAME 5/223
+------------------------------------------------------------
+Selected: frame_0005.jpg
+Timestamp: 00:00:04
+Window: 00:00:04 - 00:00:04 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+17 8}
+
+FRAME 6/223
+------------------------------------------------------------
+Selected: frame_0006.jpg
+Timestamp: 00:00:07
+Window: 00:00:07 - 00:00:07 (0.0s, 1 frames)
+Reason: New Content (4.1%)
+
+Extracted text:
+47 2013 833
+
+FRAME 7/223
+------------------------------------------------------------
+Selected: frame_0007.jpg
+Timestamp: 00:00:07
+Window: 00:00:07 - 00:00:07 (0.0s, 1 frames)
+Reason: New Content (16.7%)
+
+Extracted text:
+Person of the Year TIME S
+
+FRAME 8/223
+------------------------------------------------------------
+Selected: frame_0008.jpg
+Timestamp: 00:00:10
+Window: 00:00:10 - 00:00:10 (0.0s, 1 frames)
+Reason: New Content (21.2%)
+
+Extracted text:
+I
+
+FRAME 9/223
+------------------------------------------------------------
+Selected: frame_0009.jpg
+Timestamp: 00:00:10
+Window: 00:00:10 - 00:00:10 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+Header> </Header>
+
+FRAME 10/223
+------------------------------------------------------------
+Selected: frame_0010.jpg
+Timestamp: 00:00:10
+Window: 00:00:10 - 00:00:10 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+Header> </Header>
+
+FRAME 11/223
+------------------------------------------------------------
+Selected: frame_0011.jpg
+Timestamp: 00:00:10
+Window: 00:00:10 - 00:00:10 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+Header> </Header>
+
+FRAME 12/223
+------------------------------------------------------------
+Selected: frame_0012.jpg
+Timestamp: 00:00:11
+Window: 00:00:11 - 00:00:11 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+<Header> Logo 1 > </Header>
+
+FRAME 13/223
+------------------------------------------------------------
+Selected: frame_0013.jpg
+Timestamp: 00:00:11
+Window: 00:00:11 - 00:00:11 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> Logo 1 > </Header>
+
+FRAME 14/223
+------------------------------------------------------------
+Selected: frame_0014.jpg
+Timestamp: 00:00:11
+Window: 00:00:11 - 00:00:11 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> Logo 1 > </Header>
+
+FRAME 15/223
+------------------------------------------------------------
+Selected: frame_0015.jpg
+Timestamp: 00:00:12
+Window: 00:00:12 - 00:00:12 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+<Header> < Logo I > <Title 1 > </Header>
+
+FRAME 16/223
+------------------------------------------------------------
+Selected: frame_0016.jpg
+Timestamp: 00:00:12
+Window: 00:00:12 - 00:00:12 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> < Logo I > <Title 1 > </Header>
+
+FRAME 17/223
+------------------------------------------------------------
+Selected: frame_0017.jpg
+Timestamp: 00:00:12
+Window: 00:00:12 - 00:00:12 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+<Header> <Logo 1 > <Title I> <Action </Header>
+
+FRAME 18/223
+------------------------------------------------------------
+Selected: frame_0018.jpg
+Timestamp: 00:00:13
+Window: 00:00:13 - 00:00:13 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo 1 > <Title I> <Action </Header>
+
+FRAME 19/223
+------------------------------------------------------------
+Selected: frame_0019.jpg
+Timestamp: 00:00:13
+Window: 00:00:13 - 00:00:13 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+<Header> <Logol icon=" <Title 1 > <Action I > </Header>
+
+FRAME 20/223
+------------------------------------------------------------
+Selected: frame_0020.jpg
+Timestamp: 00:00:13
+Window: 00:00:13 - 00:00:13 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= <Title 1 > <Action I > </Header>
+
+FRAME 21/223
+------------------------------------------------------------
+Selected: frame_0021.jpg
+Timestamp: 00:00:14
+Window: 00:00:14 - 00:00:14 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+<Header> <Logo icon= <Title text-"React in 100 Seconds 1 > <Action I > </Header>
+
+FRAME 22/223
+------------------------------------------------------------
+Selected: frame_0022.jpg
+Timestamp: 00:00:14
+Window: 00:00:14 - 00:00:14 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon=" <Title text="React in 100 Seconds 1 > <Action 1 > </Header>
+
+FRAME 23/223
+------------------------------------------------------------
+Selected: frame_0023.jpg
+Timestamp: 00:00:14
+Window: 00:00:14 - 00:00:14 (0.0s, 1 frames)
+Reason: New Content (0.5%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header>
+
+FRAME 24/223
+------------------------------------------------------------
+Selected: frame_0024.jpg
+Timestamp: 00:00:15
+Window: 00:00:15 - 00:00:15 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header>
+
+FRAME 25/223
+------------------------------------------------------------
+Selected: frame_0025.jpg
+Timestamp: 00:00:15
+Window: 00:00:15 - 00:00:15 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Actionl onClick={ () => likeAndSubscribe() } /> </Header>
+
+FRAME 26/223
+------------------------------------------------------------
+Selected: frame_0026.jpg
+Timestamp: 00:00:16
+Window: 00:00:16 - 00:00:16 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header>
+
+FRAME 27/223
+------------------------------------------------------------
+Selected: frame_0027.jpg
+Timestamp: 00:00:16
+Window: 00:00:16 - 00:00:16 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header>
+
+FRAME 28/223
+------------------------------------------------------------
+Selected: frame_0028.jpg
+Timestamp: 00:00:16
+Window: 00:00:16 - 00:00:16 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header> I
+
+FRAME 29/223
+------------------------------------------------------------
+Selected: frame_0029.jpg
+Timestamp: 00:00:16
+Window: 00:00:16 - 00:00:16 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+<Header> <Logo icon= M <Title text-"React in 100 Seconds 1 > <Action onClick={ () => likeAndSubscribe() } /> </Header> I
+
+FRAME 30/223
+------------------------------------------------------------
+Selected: frame_0030.jpg
+Timestamp: 00:00:16
+Window: 00:00:16 - 00:00:16 (0.0s, 1 frames)
+Reason: New Content (6.9%)
+
+Extracted text:
+WHAT IS a COMPONENT?
+
+FRAME 31/223
+------------------------------------------------------------
+Selected: frame_0031.jpg
+Timestamp: 00:00:17
+Window: 00:00:17 - 00:00:17 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+WHAT IS a COMPONENT?
+
+FRAME 32/223
+------------------------------------------------------------
+Selected: frame_0032.jpg
+Timestamp: 00:00:17
+Window: 00:00:17 - 00:00:17 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+WHAT IS a COMPONENT? functionl
+
+FRAME 33/223
+------------------------------------------------------------
+Selected: frame_0033.jpg
+Timestamp: 00:00:17
+Window: 00:00:17 - 00:00:17 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+WHAT IS a COMPONENT? functionl
+
+FRAME 34/223
+------------------------------------------------------------
+Selected: frame_0034.jpg
+Timestamp: 00:00:17
+Window: 00:00:17 - 00:00:17 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+WHAT IS a COMPONENT? function
+
+FRAME 35/223
+------------------------------------------------------------
+Selected: frame_0035.jpg
+Timestamp: 00:00:18
+Window: 00:00:18 - 00:00:18 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+WHAT IS a COMPONENT? functionl
+
+FRAME 36/223
+------------------------------------------------------------
+Selected: frame_0036.jpg
+Timestamp: 00:00:18
+Window: 00:00:18 - 00:00:18 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+WHAT IS a COMPONENT? function [tem
+
+FRAME 37/223
+------------------------------------------------------------
+Selected: frame_0037.jpg
+Timestamp: 00:00:19
+Window: 00:00:19 - 00:00:19 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+WHAT IS a COMPONENT? function Item
+
+FRAME 38/223
+------------------------------------------------------------
+Selected: frame_0038.jpg
+Timestamp: 00:00:19
+Window: 00:00:19 - 00:00:19 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+WHAT IS a COMPONENT? function [tem
+
+FRAME 39/223
+------------------------------------------------------------
+Selected: frame_0039.jpg
+Timestamp: 00:00:19
+Window: 00:00:19 - 00:00:19 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+WHAT IS a COMPONENT? function Item(
+
+FRAME 40/223
+------------------------------------------------------------
+Selected: frame_0040.jpg
+Timestamp: 00:00:20
+Window: 00:00:20 - 00:00:20 (0.0s, 1 frames)
+Reason: New Content (6.1%)
+
+Extracted text:
+JUST 9 FUNCTION function Item(
+
+FRAME 41/223
+------------------------------------------------------------
+Selected: frame_0041.jpg
+Timestamp: 00:00:20
+Window: 00:00:20 - 00:00:20 (0.0s, 1 frames)
+Reason: New Content (1.0%)
+
+Extracted text:
+JUST 9 FUNCTION 8 function Item( ) { I
+
+FRAME 42/223
+------------------------------------------------------------
+Selected: frame_0042.jpg
+Timestamp: 00:00:20
+Window: 00:00:20 - 00:00:20 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+JUST 9 FUNCTION 8} function Item( ) {
+
+FRAME 43/223
+------------------------------------------------------------
+Selected: frame_0043.jpg
+Timestamp: 00:00:21
+Window: 00:00:21 - 00:00:21 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+JUST 9 FUNCTION function Item( ) { 8}
+
+FRAME 44/223
+------------------------------------------------------------
+Selected: frame_0044.jpg
+Timestamp: 00:00:21
+Window: 00:00:21 - 00:00:21 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+JUST 9 FUNCTION 8 function Item( ) {
+
+FRAME 45/223
+------------------------------------------------------------
+Selected: frame_0045.jpg
+Timestamp: 00:00:22
+Window: 00:00:22 - 00:00:22 (0.0s, 1 frames)
+Reason: New Content (8.1%)
+
+Extracted text:
+JUST 9 FUNCTION function Item( ) { E
+
+FRAME 46/223
+------------------------------------------------------------
+Selected: frame_0046.jpg
+Timestamp: 00:00:22
+Window: 00:00:22 - 00:00:22 (0.0s, 1 frames)
+Reason: New Content (3.2%)
+
+Extracted text:
+JUST 9 FUNCTION function Item( ) { He
+
+FRAME 47/223
+------------------------------------------------------------
+Selected: frame_0047.jpg
+Timestamp: 00:00:22
+Window: 00:00:22 - 00:00:22 (0.0s, 1 frames)
+Reason: New Content (8.6%)
+
+Extracted text:
+function Item( ) { 3
+
+FRAME 48/223
+------------------------------------------------------------
+Selected: frame_0048.jpg
+Timestamp: 00:00:23
+Window: 00:00:23 - 00:00:23 (0.0s, 1 frames)
+Reason: New Content (4.6%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 49/223
+------------------------------------------------------------
+Selected: frame_0049.jpg
+Timestamp: 00:00:23
+Window: 00:00:23 - 00:00:23 (0.0s, 1 frames)
+Reason: New Content (3.0%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 50/223
+------------------------------------------------------------
+Selected: frame_0050.jpg
+Timestamp: 00:00:23
+Window: 00:00:23 - 00:00:23 (0.0s, 1 frames)
+Reason: New Content (1.6%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 51/223
+------------------------------------------------------------
+Selected: frame_0051.jpg
+Timestamp: 00:00:23
+Window: 00:00:23 - 00:00:23 (0.0s, 1 frames)
+Reason: New Content (1.3%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 52/223
+------------------------------------------------------------
+Selected: frame_0052.jpg
+Timestamp: 00:00:24
+Window: 00:00:24 - 00:00:24 (0.0s, 1 frames)
+Reason: New Content (2.0%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 53/223
+------------------------------------------------------------
+Selected: frame_0053.jpg
+Timestamp: 00:00:24
+Window: 00:00:24 - 00:00:24 (0.0s, 1 frames)
+Reason: New Content (0.9%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 54/223
+------------------------------------------------------------
+Selected: frame_0054.jpg
+Timestamp: 00:00:24
+Window: 00:00:24 - 00:00:24 (0.0s, 1 frames)
+Reason: New Content (1.6%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 55/223
+------------------------------------------------------------
+Selected: frame_0055.jpg
+Timestamp: 00:00:24
+Window: 00:00:24 - 00:00:24 (0.0s, 1 frames)
+Reason: New Content (8.4%)
+
+Extracted text:
+function Item( ) {
+
+FRAME 56/223
+------------------------------------------------------------
+Selected: frame_0056.jpg
+Timestamp: 00:00:25
+Window: 00:00:25 - 00:00:25 (0.0s, 1 frames)
+Reason: New Content (1.1%)
+
+Extracted text:
+function Item() R
+
+FRAME 57/223
+------------------------------------------------------------
+Selected: frame_0057.jpg
+Timestamp: 00:00:25
+Window: 00:00:25 - 00:00:25 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+function Item() return
+
+FRAME 58/223
+------------------------------------------------------------
+Selected: frame_0058.jpg
+Timestamp: 00:00:25
+Window: 00:00:25 - 00:00:25 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { return
+
+FRAME 59/223
+------------------------------------------------------------
+Selected: frame_0059.jpg
+Timestamp: 00:00:28
+Window: 00:00:28 - 00:00:28 (0.0s, 1 frames)
+Reason: New Content (1.8%)
+
+Extracted text:
+function Item( ) { return <pxHi Mom <lp>
+
+FRAME 60/223
+------------------------------------------------------------
+Selected: frame_0060.jpg
+Timestamp: 00:00:28
+Window: 00:00:28 - 00:00:28 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { return <pxHi Mom <lp>
+
+FRAME 61/223
+------------------------------------------------------------
+Selected: frame_0061.jpg
+Timestamp: 00:00:28
+Window: 00:00:28 - 00:00:28 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item( ) { return <p>Hi Mom <lp>
+
+FRAME 62/223
+------------------------------------------------------------
+Selected: frame_0062.jpg
+Timestamp: 00:00:29
+Window: 00:00:29 - 00:00:29 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item( ) { return <pxHi Mom <lp>
+
+FRAME 63/223
+------------------------------------------------------------
+Selected: frame_0063.jpg
+Timestamp: 00:00:29
+Window: 00:00:29 - 00:00:29 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item( ) { return <p>Hi Mom <lp>
+
+FRAME 64/223
+------------------------------------------------------------
+Selected: frame_0064.jpg
+Timestamp: 00:00:30
+Window: 00:00:30 - 00:00:30 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item( ) { return <pxHi Mom <lp>
+
+FRAME 65/223
+------------------------------------------------------------
+Selected: frame_0065.jpg
+Timestamp: 00:00:30
+Window: 00:00:30 - 00:00:30 (0.0s, 1 frames)
+Reason: New Content (9.6%)
+
+Extracted text:
+HtmL 5 JS function Item( ) { return (JSX)
+
+FRAME 66/223
+------------------------------------------------------------
+Selected: frame_0066.jpg
+Timestamp: 00:00:32
+Window: 00:00:32 - 00:00:32 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+HtmL 5 JS function Item( ) { return (JSX) I
+
+FRAME 67/223
+------------------------------------------------------------
+Selected: frame_0067.jpg
+Timestamp: 00:00:33
+Window: 00:00:33 - 00:00:33 (0.0s, 1 frames)
+Reason: New Content (9.3%)
+
+Extracted text:
+function Item( ) { return <px p
+
+FRAME 68/223
+------------------------------------------------------------
+Selected: frame_0068.jpg
+Timestamp: 00:00:33
+Window: 00:00:33 - 00:00:33 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item( ) { I return <px p
+
+FRAME 69/223
+------------------------------------------------------------
+Selected: frame_0069.jpg
+Timestamp: 00:00:34
+Window: 00:00:34 - 00:00:34 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(1) { return <py p
+
+FRAME 70/223
+------------------------------------------------------------
+Selected: frame_0070.jpg
+Timestamp: 00:00:34
+Window: 00:00:34 - 00:00:34 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item { return <px</p>
+
+FRAME 71/223
+------------------------------------------------------------
+Selected: frame_0071.jpg
+Timestamp: 00:00:34
+Window: 00:00:34 - 00:00:34 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item { return <px</p>
+
+FRAME 72/223
+------------------------------------------------------------
+Selected: frame_0072.jpg
+Timestamp: 00:00:34
+Window: 00:00:34 - 00:00:34 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item I { return <px</p>
+
+FRAME 73/223
+------------------------------------------------------------
+Selected: frame_0073.jpg
+Timestamp: 00:00:34
+Window: 00:00:34 - 00:00:34 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item(pri { return <px</p>
+
+FRAME 74/223
+------------------------------------------------------------
+Selected: frame_0074.jpg
+Timestamp: 00:00:35
+Window: 00:00:35 - 00:00:35 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(pr { return <px</p>
+
+FRAME 75/223
+------------------------------------------------------------
+Selected: frame_0075.jpg
+Timestamp: 00:00:35
+Window: 00:00:35 - 00:00:35 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Iten(prop { return <px</p>
+
+FRAME 76/223
+------------------------------------------------------------
+Selected: frame_0076.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Itemk(props { return <px</p>
+
+FRAME 77/223
+------------------------------------------------------------
+Selected: frame_0077.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Itemfprops { return <px</p>
+
+FRAME 78/223
+------------------------------------------------------------
+Selected: frame_0078.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props_ { return <px</p>
+
+FRAME 79/223
+------------------------------------------------------------
+Selected: frame_0079.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props { return <px</p>
+
+FRAME 80/223
+------------------------------------------------------------
+Selected: frame_0080.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item (props { return <p>K]p>
+
+FRAME 81/223
+------------------------------------------------------------
+Selected: frame_0081.jpg
+Timestamp: 00:00:36
+Window: 00:00:36 - 00:00:36 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+function Item (props { return <pxK]p>
+
+FRAME 82/223
+------------------------------------------------------------
+Selected: frame_0082.jpg
+Timestamp: 00:00:37
+Window: 00:00:37 - 00:00:37 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item(props) { return <pyt p
+
+FRAME 83/223
+------------------------------------------------------------
+Selected: frame_0083.jpg
+Timestamp: 00:00:37
+Window: 00:00:37 - 00:00:37 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+function Item(props) { return <py p
+
+FRAME 84/223
+------------------------------------------------------------
+Selected: frame_0084.jpg
+Timestamp: 00:00:37
+Window: 00:00:37 - 00:00:37 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+function Item(props) { return <pE Ip>
+
+FRAME 85/223
+------------------------------------------------------------
+Selected: frame_0085.jpg
+Timestamp: 00:00:37
+Window: 00:00:37 - 00:00:37 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p>KkKp>
+
+FRAME 86/223
+------------------------------------------------------------
+Selected: frame_0086.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (0.8%)
+
+Extracted text:
+function Item(props) { return <p> {HkVp
+
+FRAME 87/223
+------------------------------------------------------------
+Selected: frame_0087.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p> {}kVpE
+
+FRAME 88/223
+------------------------------------------------------------
+Selected: frame_0088.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item(props) { return <pyi <Hp>
+
+FRAME 89/223
+------------------------------------------------------------
+Selected: frame_0089.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props) { return <p>kH <]p>
+
+FRAME 90/223
+------------------------------------------------------------
+Selected: frame_0090.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (1.1%)
+
+Extracted text:
+function Item(props) { return <p>klprio props process prompt khp>
+
+FRAME 91/223
+------------------------------------------------------------
+Selected: frame_0091.jpg
+Timestamp: 00:00:38
+Window: 00:00:38 - 00:00:38 (0.0s, 1 frames)
+Reason: New Content (1.4%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p>
+
+FRAME 92/223
+------------------------------------------------------------
+Selected: frame_0092.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+function Item(props) { leturn <p> {props.text}</p>
+
+FRAME 93/223
+------------------------------------------------------------
+Selected: frame_0093.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (1.3%)
+
+Extracted text:
+function Item(props) K return <p> {props.text}</p>
+
+FRAME 94/223
+------------------------------------------------------------
+Selected: frame_0094.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) K return <p> {props.text}</p> I
+
+FRAME 95/223
+------------------------------------------------------------
+Selected: frame_0095.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props) K return <p> {props.text}</p> I
+
+FRAME 96/223
+------------------------------------------------------------
+Selected: frame_0096.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p>
+
+FRAME 97/223
+------------------------------------------------------------
+Selected: frame_0097.jpg
+Timestamp: 00:00:39
+Window: 00:00:39 - 00:00:39 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> I
+
+FRAME 98/223
+------------------------------------------------------------
+Selected: frame_0098.jpg
+Timestamp: 00:00:40
+Window: 00:00:40 - 00:00:40 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> I
+
+FRAME 99/223
+------------------------------------------------------------
+Selected: frame_0099.jpg
+Timestamp: 00:00:40
+Window: 00:00:40 - 00:00:40 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> I
+
+FRAME 100/223
+------------------------------------------------------------
+Selected: frame_0100.jpg
+Timestamp: 00:00:40
+Window: 00:00:40 - 00:00:40 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> I
+
+FRAME 101/223
+------------------------------------------------------------
+Selected: frame_0101.jpg
+Timestamp: 00:00:41
+Window: 00:00:41 - 00:00:41 (0.0s, 1 frames)
+Reason: New Content (2.7%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> <Item text="
+
+FRAME 102/223
+------------------------------------------------------------
+Selected: frame_0102.jpg
+Timestamp: 00:00:41
+Window: 00:00:41 - 00:00:41 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> <Item text=" I
+
+FRAME 103/223
+------------------------------------------------------------
+Selected: frame_0103.jpg
+Timestamp: 00:00:41
+Window: 00:00:41 - 00:00:41 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> <Item text="
+
+FRAME 104/223
+------------------------------------------------------------
+Selected: frame_0104.jpg
+Timestamp: 00:00:41
+Window: 00:00:41 - 00:00:41 (0.0s, 1 frames)
+Reason: New Content (6.4%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> it REACTS to changes <Item text="
+
+FRAME 105/223
+------------------------------------------------------------
+Selected: frame_0105.jpg
+Timestamp: 00:00:41
+Window: 00:00:41 - 00:00:41 (0.0s, 1 frames)
+Reason: New Content (0.7%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> it REACTS to changes Item text=
+
+FRAME 106/223
+------------------------------------------------------------
+Selected: frame_0106.jpg
+Timestamp: 00:00:42
+Window: 00:00:42 - 00:00:42 (0.0s, 1 frames)
+Reason: New Content (0.8%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> it REACTS to changes <Item text=
+
+FRAME 107/223
+------------------------------------------------------------
+Selected: frame_0107.jpg
+Timestamp: 00:00:42
+Window: 00:00:42 - 00:00:42 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item(props) { return <p> {props.text}</p> it REACTS to changes MI <Item text=
+
+FRAME 108/223
+------------------------------------------------------------
+Selected: frame_0108.jpg
+Timestamp: 00:00:47
+Window: 00:00:47 - 00:00:47 (0.0s, 1 frames)
+Reason: New Content (10.8%)
+
+Extracted text:
+import { useStatel } from function Item() {
+
+FRAME 109/223
+------------------------------------------------------------
+Selected: frame_0109.jpg
+Timestamp: 00:00:47
+Window: 00:00:47 - 00:00:47 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+import 3 useState from function Item() {
+
+FRAME 110/223
+------------------------------------------------------------
+Selected: frame_0110.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+import { useState } from react 3 function Item() {
+
+FRAME 111/223
+------------------------------------------------------------
+Selected: frame_0111.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+import { useState } from react 3 function Item() {
+
+FRAME 112/223
+------------------------------------------------------------
+Selected: frame_0112.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+import { useState } from react 5 function Item() { I
+
+FRAME 113/223
+------------------------------------------------------------
+Selected: frame_0113.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+import { useState } from react 3 function Item() { I
+
+FRAME 114/223
+------------------------------------------------------------
+Selected: frame_0114.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+import { useState } from react 5 function Item() {
+
+FRAME 115/223
+------------------------------------------------------------
+Selected: frame_0115.jpg
+Timestamp: 00:00:48
+Window: 00:00:48 - 00:00:48 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+import { useState } from react 3 function Item() {
+
+FRAME 116/223
+------------------------------------------------------------
+Selected: frame_0116.jpg
+Timestamp: 00:00:49
+Window: 00:00:49 - 00:00:49 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+import { useState } from 'react ; function Item() {
+
+FRAME 117/223
+------------------------------------------------------------
+Selected: frame_0117.jpg
+Timestamp: 00:00:49
+Window: 00:00:49 - 00:00:49 (0.0s, 1 frames)
+Reason: New Content (0.9%)
+
+Extracted text:
+function Item() {
+
+FRAME 118/223
+------------------------------------------------------------
+Selected: frame_0118.jpg
+Timestamp: 00:00:50
+Window: 00:00:50 - 00:00:50 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() {
+
+FRAME 119/223
+------------------------------------------------------------
+Selected: frame_0119.jpg
+Timestamp: 00:00:50
+Window: 00:00:50 - 00:00:50 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() {
+
+FRAME 120/223
+------------------------------------------------------------
+Selected: frame_0120.jpg
+Timestamp: 00:00:50
+Window: 00:00:50 - 00:00:50 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+function Item() { const []
+
+FRAME 121/223
+------------------------------------------------------------
+Selected: frame_0121.jpg
+Timestamp: 00:00:50
+Window: 00:00:50 - 00:00:50 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const []
+
+FRAME 122/223
+------------------------------------------------------------
+Selected: frame_0122.jpg
+Timestamp: 00:00:50
+Window: 00:00:50 - 00:00:50 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const []
+
+FRAME 123/223
+------------------------------------------------------------
+Selected: frame_0123.jpg
+Timestamp: 00:00:51
+Window: 00:00:51 - 00:00:51 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const []
+
+FRAME 124/223
+------------------------------------------------------------
+Selected: frame_0124.jpg
+Timestamp: 00:00:51
+Window: 00:00:51 - 00:00:51 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+function Item( ) { const [countl ]
+
+FRAME 125/223
+------------------------------------------------------------
+Selected: frame_0125.jpg
+Timestamp: 00:00:51
+Window: 00:00:51 - 00:00:51 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { const [countl ]
+
+FRAME 126/223
+------------------------------------------------------------
+Selected: frame_0126.jpg
+Timestamp: 00:00:51
+Window: 00:00:51 - 00:00:51 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { const [countl ]
+
+FRAME 127/223
+------------------------------------------------------------
+Selected: frame_0127.jpg
+Timestamp: 00:00:51
+Window: 00:00:51 - 00:00:51 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const [count ]
+
+FRAME 128/223
+------------------------------------------------------------
+Selected: frame_0128.jpg
+Timestamp: 00:00:52
+Window: 00:00:52 - 00:00:52 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const count ]
+
+FRAME 129/223
+------------------------------------------------------------
+Selected: frame_0129.jpg
+Timestamp: 00:00:52
+Window: 00:00:52 - 00:00:52 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item( ) { const [count, 1
+
+FRAME 130/223
+------------------------------------------------------------
+Selected: frame_0130.jpg
+Timestamp: 00:00:52
+Window: 00:00:52 - 00:00:52 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { const count,
+
+FRAME 131/223
+------------------------------------------------------------
+Selected: frame_0131.jpg
+Timestamp: 00:00:52
+Window: 00:00:52 - 00:00:52 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item( ) { const count,
+
+FRAME 132/223
+------------------------------------------------------------
+Selected: frame_0132.jpg
+Timestamp: 00:00:52
+Window: 00:00:52 - 00:00:52 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const Icount,
+
+FRAME 133/223
+------------------------------------------------------------
+Selected: frame_0133.jpg
+Timestamp: 00:00:53
+Window: 00:00:53 - 00:00:53 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item() { const Icount, setCount
+
+FRAME 134/223
+------------------------------------------------------------
+Selected: frame_0134.jpg
+Timestamp: 00:00:53
+Window: 00:00:53 - 00:00:53 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const [count, setCount
+
+FRAME 135/223
+------------------------------------------------------------
+Selected: frame_0135.jpg
+Timestamp: 00:00:53
+Window: 00:00:53 - 00:00:53 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const [count, setCount]
+
+FRAME 136/223
+------------------------------------------------------------
+Selected: frame_0136.jpg
+Timestamp: 00:00:53
+Window: 00:00:53 - 00:00:53 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+function Item() { const [count, setCount] = useState (p);
+
+FRAME 137/223
+------------------------------------------------------------
+Selected: frame_0137.jpg
+Timestamp: 00:00:54
+Window: 00:00:54 - 00:00:54 (0.0s, 1 frames)
+Reason: New Content (2.6%)
+
+Extracted text:
+function Item() { const [count, setCount] = useState (p); REAd WRITE
+
+FRAME 138/223
+------------------------------------------------------------
+Selected: frame_0138.jpg
+Timestamp: 00:00:58
+Window: 00:00:58 - 00:00:58 (0.0s, 1 frames)
+Reason: New Content (4.1%)
+
+Extracted text:
+function Item( ) K const [count, setCount] useState(0);
+
+FRAME 139/223
+------------------------------------------------------------
+Selected: frame_0139.jpg
+Timestamp: 00:00:58
+Window: 00:00:58 - 00:00:58 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <2k/>
+
+FRAME 140/223
+------------------------------------------------------------
+Selected: frame_0140.jpg
+Timestamp: 00:00:58
+Window: 00:00:58 - 00:00:58 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <2k/>
+
+FRAME 141/223
+------------------------------------------------------------
+Selected: frame_0141.jpg
+Timestamp: 00:00:58
+Window: 00:00:58 - 00:00:58 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <|
+
+FRAME 142/223
+------------------------------------------------------------
+Selected: frame_0142.jpg
+Timestamp: 00:00:59
+Window: 00:00:59 - 00:00:59 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return
+
+FRAME 143/223
+------------------------------------------------------------
+Selected: frame_0143.jpg
+Timestamp: 00:00:59
+Window: 00:00:59 - 00:00:59 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <|
+
+FRAME 144/223
+------------------------------------------------------------
+Selected: frame_0144.jpg
+Timestamp: 00:00:59
+Window: 00:00:59 - 00:00:59 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <p> {count}</p>
+
+FRAME 145/223
+------------------------------------------------------------
+Selected: frame_0145.jpg
+Timestamp: 00:00:59
+Window: 00:00:59 - 00:00:59 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <p> {count}</p>
+
+FRAME 146/223
+------------------------------------------------------------
+Selected: frame_0146.jpg
+Timestamp: 00:00:59
+Window: 00:00:59 - 00:00:59 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+function Item() { const [count, setCount] useState(0); return <p> {count}</p>
+
+FRAME 147/223
+------------------------------------------------------------
+Selected: frame_0147.jpg
+Timestamp: 00:01:00
+Window: 00:01:00 - 00:01:00 (0.0s, 1 frames)
+Reason: New Content (2.1%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p>
+
+FRAME 148/223
+------------------------------------------------------------
+Selected: frame_0148.jpg
+Timestamp: 00:01:00
+Window: 00:01:00 - 00:01:00 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p>
+
+FRAME 149/223
+------------------------------------------------------------
+Selected: frame_0149.jpg
+Timestamp: 00:01:00
+Window: 00:01:00 - 00:01:00 (0.0s, 1 frames)
+Reason: New Content (0.6%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button- k/button>
+
+FRAME 150/223
+------------------------------------------------------------
+Selected: frame_0150.jpg
+Timestamp: 00:01:00
+Window: 00:01:00 - 00:01:00 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(@); return <p> {count}</p> button- </button>
+
+FRAME 151/223
+------------------------------------------------------------
+Selected: frame_0151.jpg
+Timestamp: 00:01:00
+Window: 00:01:00 - 00:01:00 (0.0s, 1 frames)
+Reason: New Content (0.5%)
+
+Extracted text:
+const [count, setCount] = useState(@); return <p> {count}</p> <buttonl </button>
+
+FRAME 152/223
+------------------------------------------------------------
+Selected: frame_0152.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> <buttonl /button>
+
+FRAME 153/223
+------------------------------------------------------------
+Selected: frame_0153.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(@); return <p> {count}</p> <buttonl </button>
+
+FRAME 154/223
+------------------------------------------------------------
+Selected: frame_0154.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(@); return <p> {count}</p> <button </button>
+
+FRAME 155/223
+------------------------------------------------------------
+Selected: frame_0155.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+const [count, setCount] = useState(@); return <p> {count}</p> button onClick={ } </button>
+
+FRAME 156/223
+------------------------------------------------------------
+Selected: frame_0156.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button onClick={ } </button>
+
+FRAME 157/223
+------------------------------------------------------------
+Selected: frame_0157.jpg
+Timestamp: 00:01:01
+Window: 00:01:01 - 00:01:01 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button onClick-{ |) => setCount } </button>
+
+FRAME 158/223
+------------------------------------------------------------
+Selected: frame_0158.jpg
+Timestamp: 00:01:02
+Window: 00:01:02 - 00:01:02 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button onClick-{ |) => setCount } </button>
+
+FRAME 159/223
+------------------------------------------------------------
+Selected: frame_0159.jpg
+Timestamp: 00:01:02
+Window: 00:01:02 - 00:01:02 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button onClick={ () => setCount } </button>
+
+FRAME 160/223
+------------------------------------------------------------
+Selected: frame_0160.jpg
+Timestamp: 00:01:02
+Window: 00:01:02 - 00:01:02 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+const [count, setCount] = useState(0); return <p> {count}</p> button onClick={ () => setCount rount </button> + 1)
+
+FRAME 161/223
+------------------------------------------------------------
+Selected: frame_0161.jpg
+Timestamp: 00:01:09
+Window: 00:01:09 - 00:01:09 (0.0s, 1 frames)
+Reason: New Content (52.3%)
+
+Extracted text:
+github comfenaqx/awesome-react#react-state-management enaqx _ awesome-react Watch 1.5k Star 38.5k <> Code Issues 82 Pull requests 67 Actions Security Insights 89 master 88 branch 0 tags Go to file Add...
+
+FRAME 162/223
+------------------------------------------------------------
+Selected: frame_0162.jpg
+Timestamp: 00:01:10
+Window: 00:01:10 - 00:01:10 (0.0s, 1 frames)
+Reason: New Content (4.3%)
+
+Extracted text:
+githubcomfenaqx/awesome-react#react-state-management master 88 branch tags Go to file Add file Code About A collection of aweso karesztrk and Haroenv Update READMEmd 272d532  12 days ago 1,834 commits...
+
+FRAME 163/223
+------------------------------------------------------------
+Selected: frame_0163.jpg
+Timestamp: 00:01:11
+Window: 00:01:11 - 00:01:11 (0.0s, 1 frames)
+Reason: New Content (4.1%)
+
+Extracted text:
+github com/enaqx/awesome-react-react-state-management 7 cuiieciiui 0i awesu karesztrk and Haroenv Update READMEmd 272d532  12 days ago 1,834 commits regarding React ecosy react react-native travisyml ...
+
+FRAME 164/223
+------------------------------------------------------------
+Selected: frame_0164.jpg
+Timestamp: 00:01:11
+Window: 00:01:11 - 00:01:11 (0.0s, 1 frames)
+Reason: New Content (3.7%)
+
+Extracted text:
+github comfenaqx/awesome-react#react-state-management travisyml added React Material Web Components (#907) 2 years ago react react-native samples awesome-lis READMEmd Update READMEmd 12 ago react-apps...
+
+FRAME 165/223
+------------------------------------------------------------
+Selected: frame_0165.jpg
+Timestamp: 00:01:11
+Window: 00:01:11 - 00:01:11 (0.0s, 1 frames)
+Reason: New Content (3.4%)
+
+Extracted text:
+github comfenaqx/awesome-react#react-state-management JPiJ READMEmd Update READMEmd 12 days ago react-apps Readme README.md Awesome React awesome Releases A collection of awesome things regarding the ...
+
+FRAME 166/223
+------------------------------------------------------------
+Selected: frame_0166.jpg
+Timestamp: 00:01:19
+Window: 00:01:19 - 00:01:19 (0.0s, 1 frames)
+Reason: New Content (41.5%)
+
+Extracted text:
+https I/github com/enaqx/awesome-react gitrubconvanin trunx Super Saiyan React components, son of awesome Bulma, implemented in TypeScript tailwind-react-ui React utility component primitives & Ul fra...
+
+FRAME 167/223
+------------------------------------------------------------
+Selected: frame_0167.jpg
+Timestamp: 00:01:19
+Window: 00:01:19 - 00:01:19 (0.0s, 1 frames)
+Reason: New Content (20.8%)
+
+Extracted text:
+gurb comy JOma React Avesome Components Awesome React Components list react-select The Select Component for React there's a react-beautiful-dnd Beautiful and accessible and drop for lists with React r...
+
+FRAME 168/223
+------------------------------------------------------------
+Selected: frame_0168.jpg
+Timestamp: 00:01:21
+Window: 00:01:21 - 00:01:21 (0.0s, 1 frames)
+Reason: New Content (2.7%)
+
+Extracted text:
+gurb comenan react-parallax-tilt Easily apply tilt hover effect on React components reacte ~tsparticles A component to easily add Particles animations to your React application react-spring Spring-phy...
+
+FRAME 169/223
+------------------------------------------------------------
+Selected: frame_0169.jpg
+Timestamp: 00:01:21
+Window: 00:01:21 - 00:01:21 (0.0s, 1 frames)
+Reason: New Content (2.9%)
+
+Extracted text:
+gitrubconnx Om (cadeead Cot react-spring Spring-physics based animation for React applications: framer-motion A React to power production-ready animations: React for Command Line there's a ink React f...
+
+FRAME 170/223
+------------------------------------------------------------
+Selected: frame_0170.jpg
+Timestamp: 00:01:22
+Window: 00:01:22 - 00:01:22 (0.0s, 1 frames)
+Reason: New Content (2.6%)
+
+Extracted text:
+gurb com React Integration ReasonReact React Rails there's a ReactJS NET om ClojureScript interface Reagent A minimalistic ClojureScript interface to React js Express React views React Page Middleware...
+
+FRAME 171/223
+------------------------------------------------------------
+Selected: frame_0171.jpg
+Timestamp: 00:01:23
+Window: 00:01:23 - 00:01:23 (0.0s, 1 frames)
+Reason: New Content (2.0%)
+
+Extracted text:
+gurb comy Jome React Integration ReasonReact React-SaEr there's a Om ClojureScript interface Reagent A minimalistic ClojureScript interface to React js Express React views React Page Middleware ngReac...
+
+FRAME 172/223
+------------------------------------------------------------
+Selected: frame_0172.jpg
+Timestamp: 00:01:23
+Window: 00:01:23 - 00:01:23 (0.0s, 1 frames)
+Reason: New Content (2.1%)
+
+Extracted text:
+gurb comy Kome (Oaceend ReasonReact React Rails ReactGSojure ClojureScript interface there's a Reagent A minimalistic ClojureScript interface to React;js Express React views React Middleware ngReact R...
+
+FRAME 173/223
+------------------------------------------------------------
+Selected: frame_0173.jpg
+Timestamp: 00:01:24
+Window: 00:01:24 - 00:01:24 (0.0s, 1 frames)
+Reason: New Content (2.0%)
+
+Extracted text:
+gurb comy redux mobx flux recoil there's a xState React AR and VR React 360 Create exciting 360 and VR experiences using React Viro React Platform for rapidly building ARNVR applications React Native ...
+
+FRAME 174/223
+------------------------------------------------------------
+Selected: frame_0174.jpg
+Timestamp: 00:01:24
+Window: 00:01:24 - 00:01:24 (0.0s, 1 frames)
+Reason: New Content (1.8%)
+
+Extracted text:
+gitrubconvenaV Kome (Oaceend Mnjctcn: react-masonry- CSS Fast Masonry layout powered by CSS, dependency free react-c ~captcha A react js reCAPTCHA for Google reaptcha Clean; modern and simple React wr...
+
+FRAME 175/223
+------------------------------------------------------------
+Selected: frame_0175.jpg
+Timestamp: 00:01:24
+Window: 00:01:24 - 00:01:24 (0.0s, 1 frames)
+Reason: New Content (1.7%)
+
+Extracted text:
+gitrubconv AJvarome-(Caobnc Manjg mcn: reall-lieejs smmpiest DitQIrgS Delween nedci @ Teejs react-masonry-css Fast Masonry layout powered by CSS, dependency free react-captcha A reactjs reCAPTCHA for ...
+
+FRAME 176/223
+------------------------------------------------------------
+Selected: frame_0176.jpg
+Timestamp: 00:01:25
+Window: 00:01:25 - 00:01:25 (0.0s, 1 frames)
+Reason: New Content (2.3%)
+
+Extracted text:
+gitrubconvanmva Forins React Forms react-formal Better form validation and value management for React, Provides minimal wiring there's a react-forms Forms library for React valuelink full-featured two...
+
+FRAME 177/223
+------------------------------------------------------------
+Selected: frame_0177.jpg
+Timestamp: 00:01:26
+Window: 00:01:26 - 00:01:26 (0.0s, 1 frames)
+Reason: New Content (29.8%)
+
+Extracted text:
+StaTIC SITE?
+
+FRAME 178/223
+------------------------------------------------------------
+Selected: frame_0178.jpg
+Timestamp: 00:01:27
+Window: 00:01:27 - 00:01:27 (0.0s, 1 frames)
+Reason: New Content (13.9%)
+
+Extracted text:
+Gatsby
+
+FRAME 179/223
+------------------------------------------------------------
+Selected: frame_0179.jpg
+Timestamp: 00:01:28
+Window: 00:01:28 - 00:01:28 (0.0s, 1 frames)
+Reason: New Content (11.5%)
+
+Extracted text:
+SERVER-SIDE RENDERING?
+
+FRAME 180/223
+------------------------------------------------------------
+Selected: frame_0180.jpg
+Timestamp: 00:01:29
+Window: 00:01:29 - 00:01:29 (0.0s, 1 frames)
+Reason: New Content (7.3%)
+
+Extracted text:
+NEX .JS
+
+FRAME 181/223
+------------------------------------------------------------
+Selected: frame_0181.jpg
+Timestamp: 00:01:30
+Window: 00:01:30 - 00:01:30 (0.0s, 1 frames)
+Reason: New Content (6.6%)
+
+Extracted text:
+ANIMATION?
+
+FRAME 182/223
+------------------------------------------------------------
+Selected: frame_0182.jpg
+Timestamp: 00:01:31
+Window: 00:01:31 - 00:01:31 (0.0s, 1 frames)
+Reason: New Content (31.1%)
+
+Extracted text:
+React-spring visualizer The missing vVisualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity 1 00 Clamp BACK {} Bi
+
+FRAME 183/223
+------------------------------------------------------------
+Selected: frame_0183.jpg
+Timestamp: 00:01:31
+Window: 00:01:31 - 00:01:31 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+React-spring visualizer The missing vVisualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity 1 00 Clamp BACK {} Bi
+
+FRAME 184/223
+------------------------------------------------------------
+Selected: frame_0184.jpg
+Timestamp: 00:01:31
+Window: 00:01:31 - 00:01:31 (0.0s, 1 frames)
+Reason: New Content (0.5%)
+
+Extracted text:
+React-spring visualizer The missing vVisualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity Clamp BACK {} Bi
+
+FRAME 185/223
+------------------------------------------------------------
+Selected: frame_0185.jpg
+Timestamp: 00:01:31
+Window: 00:01:31 - 00:01:31 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+React-spring visualizer The missing vVisualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity Clamp BACK {} Bi
+
+FRAME 186/223
+------------------------------------------------------------
+Selected: frame_0186.jpg
+Timestamp: 00:01:31
+Window: 00:01:31 - 00:01:31 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+React-spring visualizer The missing Visualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity Clamp BACK {{} Bi
+
+FRAME 187/223
+------------------------------------------------------------
+Selected: frame_0187.jpg
+Timestamp: 00:01:32
+Window: 00:01:32 - 00:01:32 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+React-spring visualizer The missing vVisualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity duration: 739ms min: 0 00 max: 1.07 Clamp BACK {} @
+
+FRAME 188/223
+------------------------------------------------------------
+Selected: frame_0188.jpg
+Timestamp: 00:01:32
+Window: 00:01:32 - 00:01:32 (0.0s, 1 frames)
+Reason: New Content (0.0%)
+
+Extracted text:
+React-spring visualizer The missing Visualizer for your react-spring UI animations Gentle Mass Tension 120 Friction 14 Precision 0 01 Velocity duration: 739ms min: 0 00 max : 1.07 Clamp BACK {{} @
+
+FRAME 189/223
+------------------------------------------------------------
+Selected: frame_0189.jpg
+Timestamp: 00:01:32
+Window: 00:01:32 - 00:01:32 (0.0s, 1 frames)
+Reason: New Content (33.1%)
+
+Extracted text:
+FORMIK
+
+FRAME 190/223
+------------------------------------------------------------
+Selected: frame_0190.jpg
+Timestamp: 00:01:33
+Window: 00:01:33 - 00:01:33 (0.0s, 1 frames)
+Reason: New Content (10.3%)
+
+Extracted text:
+STATE MANAGEMENT?
+
+FRAME 191/223
+------------------------------------------------------------
+Selected: frame_0191.jpg
+Timestamp: 00:01:36
+Window: 00:01:36 - 00:01:36 (0.0s, 1 frames)
+Reason: New Content (23.5%)
+
+Extracted text:
+REDUX STATE MR GEMeNT? MOBX FLUX RECOIL XSTATE
+
+FRAME 192/223
+------------------------------------------------------------
+Selected: frame_0192.jpg
+Timestamp: 00:01:36
+Window: 00:01:36 - 00:01:36 (0.0s, 1 frames)
+Reason: New Content (0.4%)
+
+Extracted text:
+REDUX STATE MR GEMeNT? MOBX FLUX RECOIL XSTATE
+
+FRAME 193/223
+------------------------------------------------------------
+Selected: frame_0193.jpg
+Timestamp: 00:01:37
+Window: 00:01:37 - 00:01:37 (0.0s, 1 frames)
+Reason: New Content (31.7%)
+
+FRAME 194/223
+------------------------------------------------------------
+Selected: frame_0194.jpg
+Timestamp: 00:01:38
+Window: 00:01:38 - 00:01:38 (0.0s, 1 frames)
+Reason: New Content (10.5%)
+
+Extracted text:
+GrDJFD 77c Fr 327 37gr 1EA8E O5etth Feak STANLEY AUTO CLUB STAKLEY Fe
+
+FRAME 195/223
+------------------------------------------------------------
+Selected: frame_0195.jpg
+Timestamp: 00:01:39
+Window: 00:01:39 - 00:01:39 (0.0s, 1 frames)
+Reason: New Content (8.1%)
+
+Extracted text:
+GrDJFD 77c Fr 327 37gr 1EA8E O5etth Feak STANLEY AUTO CLUB STAKLEY Fe ED
+
+FRAME 196/223
+------------------------------------------------------------
+Selected: frame_0196.jpg
+Timestamp: 00:01:40
+Window: 00:01:40 - 00:01:40 (0.0s, 1 frames)
+Reason: New Content (26.2%)
+
+FRAME 197/223
+------------------------------------------------------------
+Selected: frame_0197.jpg
+Timestamp: 00:01:41
+Window: 00:01:41 - 00:01:41 (0.0s, 1 frames)
+Reason: New Content (0.5%)
+
+FRAME 198/223
+------------------------------------------------------------
+Selected: frame_0198.jpg
+Timestamp: 00:01:43
+Window: 00:01:43 - 00:01:43 (0.0s, 1 frames)
+Reason: New Content (2.9%)
+
+Extracted text:
+REACT NATIVE
+
+FRAME 199/223
+------------------------------------------------------------
+Selected: frame_0199.jpg
+Timestamp: 00:01:44
+Window: 00:01:44 - 00:01:44 (0.0s, 1 frames)
+Reason: New Content (2.5%)
+
+Extracted text:
+REACT NATIVE
+
+FRAME 200/223
+------------------------------------------------------------
+Selected: frame_0200.jpg
+Timestamp: 00:01:47
+Window: 00:01:47 - 00:01:47 (0.0s, 1 frames)
+Reason: New Content (33.0%)
+
+Extracted text:
+in reactjs United States Jobs Date Posted Experience Level Company Reactjs in United States Job Alert Off 40,417 results Mobile Application Developer Promoted Hrerisng HireRising Phoenix AZ Actively r...
+
+FRAME 201/223
+------------------------------------------------------------
+Selected: frame_0201.jpg
+Timestamp: 00:01:52
+Window: 00:01:52 - 00:01:52 (0.0s, 1 frames)
+Reason: New Content (31.3%)
+
+Extracted text:
+JS LIBRARY_ 8 for build
+
+FRAME 202/223
+------------------------------------------------------------
+Selected: frame_0202.jpg
+Timestamp: 00:01:53
+Window: 00:01:53 - 00:01:53 (0.0s, 1 frames)
+Reason: New Content (2.3%)
+
+Extracted text:
+JS LIBRARY 8 for building Uls
+
+FRAME 203/223
+------------------------------------------------------------
+Selected: frame_0203.jpg
+Timestamp: 00:01:54
+Window: 00:01:54 - 00:01:54 (0.0s, 1 frames)
+Reason: New Content (18.9%)
+
+Extracted text:
+Aleks D 6 months ago 100 seconds of React REPLY
+
+FRAME 204/223
+------------------------------------------------------------
+Selected: frame_0204.jpg
+Timestamp: 00:01:54
+Window: 00:01:54 - 00:01:54 (0.0s, 1 frames)
+Reason: New Content (16.3%)
+
+Extracted text:
+Aleks D 6 months ago Namik Batra 6 months ago 100 seconds of React 100 sec of Jenkins? REPLY Or 100 secs of reactjs
+
+FRAME 205/223
+------------------------------------------------------------
+Selected: frame_0205.jpg
+Timestamp: 00:01:54
+Window: 00:01:54 - 00:01:54 (0.0s, 1 frames)
+Reason: New Content (10.7%)
+
+Extracted text:
+Qufy 6 months ago 100 seconds of ReactJS or React Native 0 4 REPLY Aleks D 6 months ago Namik Batra 6 months ago 100 seconds of React 100 sec of Jenkins? REPLY Or 100 secs of reactjs
+
+FRAME 206/223
+------------------------------------------------------------
+Selected: frame_0206.jpg
+Timestamp: 00:01:55
+Window: 00:01:55 - 00:01:55 (0.0s, 1 frames)
+Reason: New Content (8.4%)
+
+Extracted text:
+meta culture 6 months ago react hooks in 100 seconds REPLY Qufy 6 months ago 100 seconds of ReactJS or React Native 0 4 REPLY Aleks D 6 months ago Namik Batra 6 months ago 100 seconds of React 100 sec...
+
+FRAME 207/223
+------------------------------------------------------------
+Selected: frame_0207.jpg
+Timestamp: 00:01:55
+Window: 00:01:55 - 00:01:55 (0.0s, 1 frames)
+Reason: New Content (16.9%)
+
+Extracted text:
+meta culture 6 months ago react hooks in 100 seconds REPLY Qufy 6 months ago i Note 4 6 months ago 100 seconds of ReactJS or React Native Make these pleaaaaaaaaaaaaaaase !!! 0 4 REPLY 100 second of ng...
+
+FRAME 208/223
+------------------------------------------------------------
+Selected: frame_0208.jpg
+Timestamp: 00:01:55
+Window: 00:01:55 - 00:01:55 (0.0s, 1 frames)
+Reason: New Content (13.8%)
+
+Extracted text:
+undsLikeSalt 6 months ago meta culture 6 months ago 00 seconds of react js react hooks in 100 seconds REPLY REPLY Qufy 6 months ago i Note 4 6 months ago 100 seconds of ReactJS or React Native Make th...
+
+FRAME 209/223
+------------------------------------------------------------
+Selected: frame_0209.jpg
+Timestamp: 00:01:56
+Window: 00:01:56 - 00:01:56 (0.0s, 1 frames)
+Reason: New Content (1.0%)
+
+Extracted text:
+SoundsLikeSalt 6 months ago meta culture 6 months ago 100 seconds of react js react hooks in 100 seconds REPLY REPLY Qufy 6 months ago i Note 4 6 months ago 100 seconds of ReactJS or React Native Make...
+
+FRAME 210/223
+------------------------------------------------------------
+Selected: frame_0210.jpg
+Timestamp: 00:01:56
+Window: 00:01:56 - 00:01:56 (0.0s, 1 frames)
+Reason: New Content (3.0%)
+
+Extracted text:
+SoundsLikeSalt 6 months ago meta culture 6 months ago 100 seconds of react js react hooks in 100 seconds REPLY REPLY Qufy 6 months ago i Note 4 6 months ago 100 seconds of ReactJS or React Native Make...
+
+FRAME 211/223
+------------------------------------------------------------
+Selected: frame_0211.jpg
+Timestamp: 00:01:56
+Window: 00:01:56 - 00:01:56 (0.0s, 1 frames)
+Reason: New Content (8.0%)
+
+Extracted text:
+SoundsLikeSalt 6 mo meta culture 6 months ago 100 seconds of react react hooks in 100 seconds REPLY REPLY Qufy 6 months ago i Note 4 6 m Iths ago 100 seconds of ReactJs or Rel Make these pleaaaaaaaaaa...
+
+FRAME 212/223
+------------------------------------------------------------
+Selected: frame_0212.jpg
+Timestamp: 00:01:57
+Window: 00:01:57 - 00:01:57 (0.0s, 1 frames)
+Reason: New Content (15.7%)
+
+Extracted text:
+SoundsLikeSalt 6 months ago meta culture 6 months ago 100 seconds of react js react hooks in 100 seconds REPLY REPLY Qufy 6 months ago 4 6 months ago 100 seconds of Rea Nati kke thege pleaaaaaaaaaaaaa...
+
+FRAME 213/223
+------------------------------------------------------------
+Selected: frame_0213.jpg
+Timestamp: 00:01:57
+Window: 00:01:57 - 00:01:57 (0.0s, 1 frames)
+Reason: New Content (39.6%)
+
+Extracted text:
+SoundsLikeSalt 6 months ago meta culture 6 months ago react js react hooks in 100 seconds REPLY PLY Qufy 6 months ago 100 seconds of ReactJS or React Nativ Ise WW! 3 4 REPLY Namik Batra 6 m 100 so Or ...
+
+FRAME 214/223
+------------------------------------------------------------
+Selected: frame_0214.jpg
+Timestamp: 00:01:57
+Window: 00:01:57 - 00:01:57 (0.0s, 1 frames)
+Reason: New Content (41.2%)
+
+FRAME 215/223
+------------------------------------------------------------
+Selected: frame_0215.jpg
+Timestamp: 00:01:57
+Window: 00:01:57 - 00:01:57 (0.0s, 1 frames)
+Reason: New Content (0.5%)
+
+FRAME 216/223
+------------------------------------------------------------
+Selected: frame_0216.jpg
+Timestamp: 00:01:58
+Window: 00:01:58 - 00:01:58 (0.0s, 1 frames)
+Reason: New Content (0.3%)
+
+Extracted text:
+fires
+
+FRAME 217/223
+------------------------------------------------------------
+Selected: frame_0217.jpg
+Timestamp: 00:01:58
+Window: 00:01:58 - 00:01:58 (0.0s, 1 frames)
+Reason: New Content (0.2%)
+
+Extracted text:
+fireship
+
+FRAME 218/223
+------------------------------------------------------------
+Selected: frame_0218.jpg
+Timestamp: 00:01:58
+Window: 00:01:58 - 00:01:58 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+fireship io
+
+FRAME 219/223
+------------------------------------------------------------
+Selected: frame_0219.jpg
+Timestamp: 00:02:00
+Window: 00:02:00 - 00:02:00 (0.0s, 1 frames)
+Reason: New Content (1.4%)
+
+Extracted text:
+fireship io
+
+FRAME 220/223
+------------------------------------------------------------
+Selected: frame_0220.jpg
+Timestamp: 00:02:00
+Window: 00:02:00 - 00:02:00 (0.0s, 1 frames)
+Reason: New Content (29.4%)
+
+Extracted text:
+Delaney 3.54K subscrit HOME CHANNELS Uplo Oa Ts (on Fireship.io) How 1 Make DE g tutorials on YouTube for fireship.io. VIDEOS orkflow plus other wisdom for starting a Jon proxreship.io 9:03
+
+FRAME 221/223
+------------------------------------------------------------
+Selected: frame_0221.jpg
+Timestamp: 00:02:00
+Window: 00:02:00 - 00:02:00 (0.0s, 1 frames)
+Reason: New Content (20.1%)
+
+Extracted text:
+Jeff Delaney 3.54K subscribers HOME VIDEOS PLAYLISTS COMMUNITY CHANNELS Uploads How Make Videos for Programmers (on Fireship.io) How 1 Make CODE 2K views weeks ago am often asked how | @reate programm...
+
+FRAME 222/223
+------------------------------------------------------------
+Selected: frame_0222.jpg
+Timestamp: 00:02:01
+Window: 00:02:01 - 00:02:01 (0.0s, 1 frames)
+Reason: New Content (0.1%)
+
+Extracted text:
+Jeff Delaney 3.54K subscribers HOME VIDEOS PLAYLISTS COMMUNITY CHANNELS Uploads How Make Videos for Programmers (on Fireship.io) How 1 Make CODE 20K views 3 weeks ago am often asked how | create progr...
+
+FRAME 223/223
+------------------------------------------------------------
+Selected: frame_0223.jpg
+Timestamp: 00:02:03
+Window: 00:02:03 - 00:02:03 (0.0s, 1 frames)
+Reason: New Content (50.7%)
+
+Extracted text:
+thanks for watchingl
+

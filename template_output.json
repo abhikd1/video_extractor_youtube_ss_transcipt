@@ -1,0 +1,70 @@
+{
+    "topic": "Example Topic",
+    "extraction_date": "2026-01-01",
+    "videos": [
+        {
+            "url": "https://youtube.com/watch?v=EXAMPLE_ID",
+            "title": "Example Video Title",
+            "duration": "00:15:30",
+            "transcript": [
+                {
+                    "timestamp": "00:00:00",
+                    "text": "Introduction to the topic..."
+                },
+                {
+                    "timestamp": "00:00:15",
+                    "text": "First main point..."
+                }
+            ],
+            "visuals": [
+                {
+                    "timestamp": "00:00:05",
+                    "filename": "frame_0001.jpg",
+                    "ocr_text": "Title Slide: Welcome",
+                    "description": "Opening title slide with course name"
+                },
+                {
+                    "timestamp": "00:01:30",
+                    "filename": "frame_0002.jpg",
+                    "ocr_text": "Key Concept: y = mx + b",
+                    "description": "Mathematical equation on whiteboard"
+                }
+            ],
+            "chapters": [
+                {
+                    "timestamp": "00:00:00",
+                    "title": "Introduction"
+                },
+                {
+                    "timestamp": "00:02:00",
+                    "title": "Main Content"
+                },
+                {
+                    "timestamp": "00:12:00",
+                    "title": "Conclusion"
+                }
+            ],
+            "metadata": {
+                "channel": "Example Channel",
+                "upload_date": "2025-12-01",
+                "view_count": 100000,
+                "tags": [
+                    "education",
+                    "tutorial",
+                    "learning"
+                ]
+            }
+        }
+    ],
+    "learning_goals": [
+        "Understand the core concepts",
+        "Be able to implement the techniques",
+        "Prepare for exam on this topic"
+    ],
+    "processing_notes": {
+        "extraction_method": "automated",
+        "ocr_engine": "paddleocr",
+        "frame_interval": "10 seconds",
+        "total_processing_time": "5 minutes"
+    }
+}

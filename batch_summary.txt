@@ -1,0 +1,24 @@
+Knowledge Machine v3 - Batch Processing Summary
+============================================================
+
+Date: 2026-01-12 22:18:29
+Mode: Sequential (memory-efficient)
+Consolidation: Original
+Total videos: 3
+Successful: 1
+Failed: 1
+Total time: 1824.8s (30.4 min)
+
+Statistics:
+  Average time: 297.6s per video
+  Total frames: 36
+  Total slides: 22
+  Average reduction: 38.9%
+
+Successful extractions:
+  1. 36 → 22 slides (38.9%) | 297.6s
+     runs\ZhowkUlvcwI
+
+Failed extractions:
+  2. https://youtu.be/j8H4D2cPbGE
+     Error: Command '['yt-dlp', '-f', 'mp4', '-o', 'runs\\j8H4D2cPbGE\\video\\video.mp4', 'https://youtu.be/j8H4D2cPbGE']' returned non-zero exit status 1.

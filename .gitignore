@@ -10,11 +10,13 @@ ENV/
 browser_session/
 extracted_videos/
 runs/
+videos/
 *.mp4
 *.mkv
 *.png
 *.jpg
 *.jpeg
+*.webm
 
 # Ignore logs
 logs/
